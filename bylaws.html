@@ -3,14 +3,16 @@
 <head>
   <meta charset="utf-8">
   <script>(function(){try{var p=localStorage.getItem('abpe-lang');if(p==='es')return;var ua=navigator.userAgent||'';if(navigator.webdriver||/bot|crawl|spider|slurp|google|bing|duckduck|baidu|yandex|facebookexternalhit|linkedin|whatsapp|telegram|preview/i.test(ua))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||'es').toLowerCase();if(p==='en'||l.indexOf('es')!==0){var f=location.pathname.split('/').pop()||'index.html';location.replace('en/'+f+location.search+location.hash);}}catch(e){}})();</script>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0OFC+jU3ncrmThnIl+L1G2femKleDvk8ShTS1CnsNnY=' 'sha256-BdCIn3sKr3gD6JT5WYSBq1N3n0mZdFV0gVH0dZfn0aI=' https://web3forms.com https://hcaptcha.com https://*.hcaptcha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://hcaptcha.com https://*.hcaptcha.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://luma.com https://lu.ma https://hcaptcha.com https://*.hcaptcha.com; connect-src 'self' https://api.web3forms.com https://docs.google.com https://hcaptcha.com https://*.hcaptcha.com; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Estatuto | ABPE · Asociación Blockchain Perú</title>
   <meta name="description" content="Fines, órganos de gobierno y reglas principales del estatuto de la Asociación Blockchain & DLT Perú, inscrito en Registros Públicos.">
   <meta name="theme-color" content="#000000">
-  <link rel="alternate" hreflang="es" href="https://blockchainperu.org/estatuto.html">
-  <link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/estatuto.html">
-  <link rel="alternate" hreflang="x-default" href="https://blockchainperu.org/estatuto.html">
-  <link rel="canonical" href="https://blockchainperu.org/estatuto.html">
+  <link rel="alternate" hreflang="es" href="https://blockchainperu.org/bylaws.html">
+  <link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/bylaws.html">
+  <link rel="alternate" hreflang="x-default" href="https://blockchainperu.org/bylaws.html">
+  <link rel="canonical" href="https://blockchainperu.org/bylaws.html">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:site" content="@ABPE_Asociacion">
   <meta property="og:site_name" content="ABPE · Asociación Blockchain &amp; DLT del Perú">
@@ -19,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="static/css/abpe.css?v=2026121719">
+  <link rel="stylesheet" href="static/css/abpe.css?v=2026121720">
   <style>
     .doc { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 64px; align-items: start; }
     .doc__toc { position: sticky; top: calc(var(--header-h) + 24px); }
@@ -41,28 +43,28 @@
     .doc__note { background: var(--abpe-cream); color: var(--abpe-orange-text); border-radius: 12px; padding: 16px 20px; font-size: 0.96rem; }
     @media (max-width: 900px) { .doc { grid-template-columns: minmax(0, 1fr); gap: 32px; } .doc__toc { position: static; } }
   </style>
-  <meta property="og:url" content="https://blockchainperu.org/estatuto.html">
+  <meta property="og:url" content="https://blockchainperu.org/bylaws.html">
 </head>
 <body>
   <div class="progress" aria-hidden="true"></div>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <a class="skip-link" href="#content">Saltar al contenido</a>
 
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="index.html#inicio" aria-label="ABPE, ir al inicio">
+      <a class="brand" href="index.html#home" aria-label="ABPE, ir al inicio">
         <img src="static/img/logo-abpe-dark.jpg" alt="ABPE · Asociación Blockchain Perú" width="479" height="195">
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
       <nav class="nav" id="menu" aria-label="Principal">
         <ul class="nav__links">
-          <li><a href="index.html#nosotros">Quiénes somos</a></li>
-          <li><a href="index.html#que-hacemos">Qué hacemos</a></li>
-          <li><a href="index.html#eventos">Eventos</a></li>
-          <li><a href="index.html#consejo">Directorio</a></li>
-          <li><a href="index.html#contacto">Contacto</a></li>
+          <li><a href="index.html#about">Quiénes somos</a></li>
+          <li><a href="index.html#what-we-do">Qué hacemos</a></li>
+          <li><a href="index.html#events">Eventos</a></li>
+          <li><a href="index.html#board">Directorio</a></li>
+          <li><a href="index.html#contact">Contacto</a></li>
         </ul>
-        <a class="btn btn--primary btn--sm" href="membresia.html">Asóciate</a>
-        <a class="lang-switch" href="en/estatuto.html" hreflang="en" lang="en" data-lang="en" aria-label="English version">EN</a>
+        <a class="btn btn--primary btn--sm" href="membership.html">Asóciate</a>
+        <a class="lang-switch" href="en/bylaws.html" hreflang="en" lang="en" data-lang="en" aria-label="English version">EN</a>
       </nav>
     </div>
   </header>
@@ -78,24 +80,24 @@
   </section>
   <div class="gradient-bar"></div>
 
-  <main class="section" id="contenido">
+  <main class="section" id="content">
     <div class="container doc">
       <aside class="doc__toc" aria-label="Contenido">
         <h4>Contenido</h4>
         <ul>
-          <li><a href="#registro">Registro</a></li>
-          <li><a href="#fines">Fines</a></li>
-          <li><a href="#patrimonio">Patrimonio</a></li>
-          <li><a href="#asociados">Asociados</a></li>
-          <li><a href="#gobierno">Órganos de gobierno</a></li>
-          <li><a href="#asamblea">Asamblea General</a></li>
-          <li><a href="#consejo">Consejo Directivo</a></li>
-          <li><a href="#etica">Comité de Ética y Disciplina</a></li>
+          <li><a href="#registration">Registro</a></li>
+          <li><a href="#purposes">Fines</a></li>
+          <li><a href="#assets">Patrimonio</a></li>
+          <li><a href="#members">Asociados</a></li>
+          <li><a href="#governance">Órganos de gobierno</a></li>
+          <li><a href="#assembly">Asamblea General</a></li>
+          <li><a href="#board">Consejo Directivo</a></li>
+          <li><a href="#ethics">Comité de Ética y Disciplina</a></li>
         </ul>
       </aside>
 
       <div class="doc__body">
-        <section id="registro">
+        <section id="registration">
           <h2>Registro</h2>
           <span class="doc__art">Partida registral N.º 14837668</span>
           <p>La Asociación Blockchain &amp; DLT Perú se constituyó por escritura pública del 2 de octubre de 2021 y está inscrita en el Registro de Personas Jurídicas de Lima (Zona Registral N.º IX de la Sunarp).</p>
@@ -103,10 +105,10 @@
           <p class="doc__note">Esta página presenta un extracto del estatuto en lenguaje directo. Ante cualquier diferencia, prevalece el texto inscrito en la partida registral.</p>
         </section>
 
-        <section id="fines">
+        <section id="purposes">
           <h2>Fines de la asociación</h2>
           <span class="doc__art">Artículo 2</span>
-          <ol class="fines">
+          <ol class="purposes">
             <li>Promover la innovación y la adopción de la tecnología blockchain en el sector privado y entre las entidades estatales, como mecanismo para impulsar transparencia y combatir la corrupción.</li>
             <li>Impulsar y contribuir a la adopción de la tecnología blockchain en el Perú y en Latinoamérica.</li>
             <li>Promover el ecosistema de innovación tecnológica blockchain a través de asistencia técnica y educativa dirigida a emprendimientos, desarrolladores, empresas privadas y entidades públicas.</li>
@@ -125,14 +127,14 @@
           </ol>
         </section>
 
-        <section id="patrimonio">
+        <section id="assets">
           <h2>Patrimonio</h2>
           <span class="doc__art">Artículo 6</span>
           <p>El patrimonio de la asociación se usa exclusivamente para lograr sus fines y objetivos. No puede distribuirse, directa ni indirectamente, entre los asociados o partes vinculadas a ellos.</p>
           <p>La asociación no puede comprometer su patrimonio para responder por las obligaciones de sus asociados.</p>
         </section>
 
-        <section id="asociados">
+        <section id="members">
           <h2>Asociados</h2>
           <span class="doc__art">Artículo 9</span>
           <ul class="rules">
@@ -141,10 +143,10 @@
             <li>El Consejo Directivo incluye la solicitud en la agenda de la siguiente Asamblea General o la somete al comité de afiliación, para su aceptación o rechazo.</li>
             <li>Los asociados ordinarios tienen voz y voto en la Asamblea General y pueden participar en las sesiones ordinarias y extraordinarias.</li>
           </ul>
-          <p class="mt-5"><a class="link-arrow" href="membresia.html">Conoce cómo asociarte</a></p>
+          <p class="mt-5"><a class="link-arrow" href="membership.html">Conoce cómo asociarte</a></p>
         </section>
 
-        <section id="gobierno">
+        <section id="governance">
           <h2>Órganos de gobierno</h2>
           <span class="doc__art">Artículo 21</span>
           <ul class="rules">
@@ -155,7 +157,7 @@
           </ul>
         </section>
 
-        <section id="asamblea">
+        <section id="assembly">
           <h2>Asamblea General de Asociados</h2>
           <span class="doc__art">Artículos 22, 23 y 26 al 29</span>
           <ul class="rules">
@@ -169,7 +171,7 @@
           </ul>
         </section>
 
-        <section id="consejo">
+        <section id="board">
           <h2>Consejo Directivo</h2>
           <span class="doc__art">Artículos 30, 31, 33, 34, 36 y 37</span>
           <ul class="rules">
@@ -179,10 +181,10 @@
             <li>El presidente del Consejo Directivo lo es también de la asociación: convoca y preside las sesiones y la Asamblea General y representa a la asociación.</li>
             <li>El vicepresidente reemplaza al presidente en caso de ausencia o impedimento.</li>
           </ul>
-          <p class="mt-5"><a class="link-arrow" href="index.html#consejo">Conoce al Consejo Directivo 2026–2028</a></p>
+          <p class="mt-5"><a class="link-arrow" href="index.html#board">Conoce al Consejo Directivo 2026–2028</a></p>
         </section>
 
-        <section id="etica">
+        <section id="ethics">
           <h2>Comité de Ética y Disciplina</h2>
           <span class="doc__art">Artículo 43</span>
           <ul class="rules">
@@ -205,24 +207,24 @@
       <div>
         <h4>Asociación</h4>
         <ul>
-          <li><a href="index.html#nosotros">Nosotros</a></li>
-          <li><a href="index.html#que-hacemos">Qué hacemos</a></li>
-          <li><a href="index.html#consejo">Directorio</a></li>
-          <li><a href="estatuto.html">Estatuto</a></li>
-          <li><a href="prensa.html">Prensa</a></li>
+          <li><a href="index.html#about">Nosotros</a></li>
+          <li><a href="index.html#what-we-do">Qué hacemos</a></li>
+          <li><a href="index.html#board">Directorio</a></li>
+          <li><a href="bylaws.html">Estatuto</a></li>
+          <li><a href="press.html">Prensa</a></li>
         </ul>
       </div>
       <div>
         <h4>Participa</h4>
         <ul>
-          <li><a href="membresia.html">Membresía</a></li>
-          <li><a href="index.html#eventos">Eventos</a></li>
-          <li><a href="index.html#noticias">Noticias</a></li>
-          <li><a href="index.html#participa">Programa de Embajadores</a></li>
-          <li><a href="index.html#participa">Comunidad</a></li>
-          <li><a href="socios.html">Socios</a></li>
-          <li><a href="index.html#preguntas">Preguntas frecuentes</a></li>
-          <li><a href="index.html#contacto">Contacto</a></li>
+          <li><a href="membership.html">Membresía</a></li>
+          <li><a href="index.html#events">Eventos</a></li>
+          <li><a href="index.html#news">Noticias</a></li>
+          <li><a href="index.html#get-involved">Programa de Embajadores</a></li>
+          <li><a href="index.html#get-involved">Comunidad</a></li>
+          <li><a href="members.html">Socios</a></li>
+          <li><a href="index.html#faq">Preguntas frecuentes</a></li>
+          <li><a href="index.html#contact">Contacto</a></li>
         </ul>
       </div>
       <div>
@@ -244,6 +246,6 @@
   </footer>
   <div class="gradient-bar"></div>
 
-  <script src="static/js/abpe.js?v=2026121719" defer></script>
+  <script src="static/js/abpe.js?v=2026121720" defer></script>
 </body>
 </html>

@@ -183,8 +183,8 @@
     tabs.forEach(function (tab) {
       tab.addEventListener('click', function () { showTab(tab.getAttribute('data-tab')); });
     });
-    var wanted = (window.location.search.match(/[?&]tipo=(persona|empresa)/) || [])[1];
-    showTab(wanted || 'persona');
+    var wanted = (window.location.search.match(/[?&]type=(individual|company)/) || [])[1];
+    showTab(wanted || 'individual');
   }
 
   // Checkbox groups: at least one required, and an optional maximum
@@ -239,6 +239,8 @@
         seen[key] = seen[key] ? seen[key] + '; ' + el.value : el.value;
       });
       Object.keys(seen).forEach(function (key) { copy.append(key, seen[key]); });
+      var replyTo = f.querySelector('input[type="email"]');
+      if (replyTo && replyTo.value) copy.append('email', replyTo.value);
       copy.append('access_key', f.getAttribute('data-key'));
       copy.append('subject', f.getAttribute('data-subject') || 'Nueva postulación | Web ABPE');
       copy.append('from_name', 'Web ABPE · Postulaciones');
@@ -302,7 +304,15 @@
       var data = new FormData();
       data.append('Formulario', 'Contacto');
       data.append('Idioma de la web', siteLanguage);
-      raw.forEach(function (value, key) { data.append(key, value); });
+      // Standard keys (name, email, message) let Web3Forms set the reply-to address;
+      // the other fields are labelled with the visible question so the email reads naturally.
+      Array.prototype.forEach.call(form.elements, function (el) {
+        if (!el.name || el.type === 'checkbox' || el.name.indexOf('h-captcha') === 0 || el.name.indexOf('g-recaptcha') === 0) return;
+        if (!el.value) return;
+        var standard = el.name === 'name' || el.name === 'email' || el.name === 'message';
+        data.append(standard ? el.name : labelFor(el), el.value);
+      });
+      if (raw.get('h-captcha-response')) data.append('h-captcha-response', raw.get('h-captcha-response'));
       data.append('access_key', form.dataset.key);
       data.append('subject', 'Nuevo mensaje desde el formulario de contacto | Web ABPE');
       data.append('from_name', 'Web ABPE · Contacto');

@@ -3,7 +3,9 @@
 <head>
   <meta charset="utf-8">
   <script>(function(){try{var p=localStorage.getItem('abpe-lang');if(p==='es')return;var ua=navigator.userAgent||'';if(navigator.webdriver||/bot|crawl|spider|slurp|google|bing|duckduck|baidu|yandex|facebookexternalhit|linkedin|whatsapp|telegram|preview/i.test(ua))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||'es').toLowerCase();if(p==='en'||l.indexOf('es')!==0){var f=location.pathname.split('/').pop()||'index.html';location.replace('en/'+f+location.search+location.hash);}}catch(e){}})();</script>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0OFC+jU3ncrmThnIl+L1G2femKleDvk8ShTS1CnsNnY=' 'sha256-BdCIn3sKr3gD6JT5WYSBq1N3n0mZdFV0gVH0dZfn0aI=' https://web3forms.com https://hcaptcha.com https://*.hcaptcha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://hcaptcha.com https://*.hcaptcha.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://luma.com https://lu.ma https://hcaptcha.com https://*.hcaptcha.com; connect-src 'self' https://api.web3forms.com https://docs.google.com https://hcaptcha.com https://*.hcaptcha.com; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Membresía | ABPE</title>
   <meta name="description" content="Tipos de membresía, beneficios, proceso de postulación y preguntas frecuentes de la Asociación Blockchain &amp; DLT del Perú.">
   <meta name="theme-color" content="#000000">
@@ -12,13 +14,13 @@
   <meta property="og:locale" content="es_PE">
   <meta property="og:title" content="Membresía | ABPE">
   <meta property="og:description" content="La asociación de quienes trabajan con Blockchain y DLT en el Perú.">
-  <meta property="og:url" content="https://blockchainperu.org/membresia.html">
+  <meta property="og:url" content="https://blockchainperu.org/membership.html">
   <meta property="og:image" content="https://blockchainperu.org/static/img/logo-abpe-dark-vertical.jpg">
 
-  <link rel="alternate" hreflang="es" href="https://blockchainperu.org/membresia.html">
-  <link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/membresia.html">
-  <link rel="alternate" hreflang="x-default" href="https://blockchainperu.org/membresia.html">
-  <link rel="canonical" href="https://blockchainperu.org/membresia.html">
+  <link rel="alternate" hreflang="es" href="https://blockchainperu.org/membership.html">
+  <link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/membership.html">
+  <link rel="alternate" hreflang="x-default" href="https://blockchainperu.org/membership.html">
+  <link rel="canonical" href="https://blockchainperu.org/membership.html">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:site" content="@ABPE_Asociacion">
   <meta property="og:site_name" content="ABPE · Asociación Blockchain &amp; DLT del Perú">
@@ -27,33 +29,33 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="static/css/abpe.css?v=2026121719">
+  <link rel="stylesheet" href="static/css/abpe.css?v=2026121720">
 </head>
 <body>
   <div class="progress" aria-hidden="true"></div>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <a class="skip-link" href="#content">Saltar al contenido</a>
 
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="index.html#inicio" aria-label="ABPE, ir al inicio">
+      <a class="brand" href="index.html#home" aria-label="ABPE, ir al inicio">
         <img src="static/img/logo-abpe-dark.jpg" alt="ABPE · Asociación Blockchain Perú" width="479" height="195">
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
       <nav class="nav" id="menu" aria-label="Principal">
         <ul class="nav__links">
-          <li><a href="index.html#nosotros">Quiénes somos</a></li>
-          <li><a href="index.html#que-hacemos">Qué hacemos</a></li>
-          <li><a href="index.html#eventos">Eventos</a></li>
-          <li><a href="index.html#consejo">Directorio</a></li>
-          <li><a href="index.html#contacto">Contacto</a></li>
+          <li><a href="index.html#about">Quiénes somos</a></li>
+          <li><a href="index.html#what-we-do">Qué hacemos</a></li>
+          <li><a href="index.html#events">Eventos</a></li>
+          <li><a href="index.html#board">Directorio</a></li>
+          <li><a href="index.html#contact">Contacto</a></li>
         </ul>
-        <a class="btn btn--primary btn--sm" href="membresia.html">Asóciate</a>
-        <a class="lang-switch" href="en/membresia.html" hreflang="en" lang="en" data-lang="en" aria-label="English version">EN</a>
+        <a class="btn btn--primary btn--sm" href="membership.html">Asóciate</a>
+        <a class="lang-switch" href="en/membership.html" hreflang="en" lang="en" data-lang="en" aria-label="English version">EN</a>
       </nav>
     </div>
   </header>
 
-  <main id="contenido">
+  <main id="content">
     <section class="page-hero has-glow">
       <div class="container">
         <span class="eyebrow">Membresía</span>
@@ -63,7 +65,7 @@
     </section>
     <div class="gradient-bar"></div>
 
-    <section class="section section--tint" id="tipos">
+    <section class="section section--tint" id="types">
       <div class="container">
         <div class="grid plans plans--5 reveal">
           <div class="plan">
@@ -71,41 +73,41 @@
             <p class="plan__for">Para profesionales, académicos, estudiantes y entusiastas de blockchain.</p>
             <p class="plan__price">S/ 300 <small>al año</small></p>
             <p class="plan__note">O su equivalente en dólares al tipo de cambio del día.</p>
-            <a class="btn btn--outline btn--block" href="postular.html?tipo=persona">Postular como persona</a>
+            <a class="btn btn--outline btn--block" href="apply.html?type=individual">Postular como persona</a>
           </div>
           <div class="plan">
             <span class="tag tag--gradient" style="align-self:flex-start">Startup</span>
             <p class="plan__for">Para empresas con menos de un año de constitución.</p>
             <p class="plan__price">US$ 150 <small>al año</small></p>
             <p class="plan__note">O su equivalente en soles al tipo de cambio del día.</p>
-            <a class="btn btn--outline btn--block" href="postular.html?tipo=empresa">Postular como startup</a>
+            <a class="btn btn--outline btn--block" href="apply.html?type=company">Postular como startup</a>
           </div>
           <div class="plan">
             <span class="tag tag--yellow" style="align-self:flex-start">Empresa</span>
             <p class="plan__for">Para empresas que trabajan con Blockchain, DLT o criptoeconomía.</p>
             <p class="plan__price">US$ 1,500 <small>al año</small></p>
             <p class="plan__note">US$ 2,500 al año desde US$ 1 millón de facturación. O su equivalente en soles al tipo de cambio del día.</p>
-            <a class="btn btn--outline btn--block" href="postular.html?tipo=empresa">Postular como empresa</a>
+            <a class="btn btn--outline btn--block" href="apply.html?type=company">Postular como empresa</a>
           </div>
           <div class="plan">
             <span class="tag tag--rose" style="align-self:flex-start">Universidad</span>
             <p class="plan__for">Para universidades e institutos que forman e investigan en blockchain y tecnologías emergentes.</p>
             <p class="plan__price plan__price--text">Conversemos</p>
             <p class="plan__note">Armamos contigo la forma de sumar a tu casa de estudios.</p>
-            <a class="btn btn--outline btn--block" href="index.html#contacto">Escríbenos</a>
+            <a class="btn btn--outline btn--block" href="index.html#contact">Escríbenos</a>
           </div>
           <div class="plan">
             <span class="tag tag--yellow" style="align-self:flex-start">Institución</span>
             <p class="plan__for">Para gremios, entidades y organizaciones que quieren trabajar con ABPE.</p>
             <p class="plan__price plan__price--text">Conversemos</p>
             <p class="plan__note">Armamos contigo la forma de sumar a tu institución.</p>
-            <a class="btn btn--outline btn--block" href="index.html#contacto">Escríbenos</a>
+            <a class="btn btn--outline btn--block" href="index.html#contact">Escríbenos</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="beneficios">
+    <section class="section" id="benefits">
       <div class="container">
         <div class="benefits benefits--flat reveal">
           <div>
@@ -128,7 +130,7 @@
               </li>
               <li>
                 <span class="num num--3">2</span>
-                <div><strong>Cartas de apoyo</strong><span class="steps__txt">El <a href="estatuto.html#asociados">estatuto</a> pide el respaldo de dos asociados hábiles. Si aún no los conoces, únete a la <a href="index.html#participa">comunidad</a>.</span></div>
+                <div><strong>Cartas de apoyo</strong><span class="steps__txt">El <a href="bylaws.html#members">estatuto</a> pide el respaldo de dos asociados hábiles. Si aún no los conoces, únete a la <a href="index.html#get-involved">comunidad</a>.</span></div>
               </li>
               <li>
                 <span class="num num--5">3</span>
@@ -145,7 +147,7 @@
         <h2>¿Tienes otra pregunta?</h2>
         <p>Escríbenos y el Consejo Directivo te responde.</p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="index.html#contacto">Escríbenos</a>
+          <a class="btn btn--primary" href="index.html#contact">Escríbenos</a>
         </div>
       </div>
     </section>
@@ -160,24 +162,24 @@
       <div>
         <h4>Asociación</h4>
         <ul>
-          <li><a href="index.html#nosotros">Nosotros</a></li>
-          <li><a href="index.html#que-hacemos">Qué hacemos</a></li>
-          <li><a href="index.html#consejo">Directorio</a></li>
-          <li><a href="estatuto.html">Estatuto</a></li>
-          <li><a href="prensa.html">Prensa</a></li>
+          <li><a href="index.html#about">Nosotros</a></li>
+          <li><a href="index.html#what-we-do">Qué hacemos</a></li>
+          <li><a href="index.html#board">Directorio</a></li>
+          <li><a href="bylaws.html">Estatuto</a></li>
+          <li><a href="press.html">Prensa</a></li>
         </ul>
       </div>
       <div>
         <h4>Participa</h4>
         <ul>
-          <li><a href="membresia.html">Membresía</a></li>
-          <li><a href="index.html#eventos">Eventos</a></li>
-          <li><a href="index.html#noticias">Noticias</a></li>
-          <li><a href="index.html#participa">Programa de Embajadores</a></li>
-          <li><a href="index.html#participa">Comunidad</a></li>
-          <li><a href="socios.html">Socios</a></li>
-          <li><a href="index.html#preguntas">Preguntas frecuentes</a></li>
-          <li><a href="index.html#contacto">Contacto</a></li>
+          <li><a href="membership.html">Membresía</a></li>
+          <li><a href="index.html#events">Eventos</a></li>
+          <li><a href="index.html#news">Noticias</a></li>
+          <li><a href="index.html#get-involved">Programa de Embajadores</a></li>
+          <li><a href="index.html#get-involved">Comunidad</a></li>
+          <li><a href="members.html">Socios</a></li>
+          <li><a href="index.html#faq">Preguntas frecuentes</a></li>
+          <li><a href="index.html#contact">Contacto</a></li>
         </ul>
       </div>
       <div>
@@ -199,6 +201,6 @@
   </footer>
   <div class="gradient-bar"></div>
 
-  <script src="static/js/abpe.js?v=2026121719" defer></script>
+  <script src="static/js/abpe.js?v=2026121720" defer></script>
 </body>
 </html>

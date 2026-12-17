@@ -3,7 +3,9 @@
 <head>
   <meta charset="utf-8">
   
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0OFC+jU3ncrmThnIl+L1G2femKleDvk8ShTS1CnsNnY=' 'sha256-BdCIn3sKr3gD6JT5WYSBq1N3n0mZdFV0gVH0dZfn0aI=' https://web3forms.com https://hcaptcha.com https://*.hcaptcha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://hcaptcha.com https://*.hcaptcha.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://luma.com https://lu.ma https://hcaptcha.com https://*.hcaptcha.com; connect-src 'self' https://api.web3forms.com https://docs.google.com https://hcaptcha.com https://*.hcaptcha.com; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>ABPE | Blockchain &amp; DLT Association of Peru</title>
   <meta name="description" content="ABPE is the Blockchain &amp; DLT Association of Peru. It brings together professionals, companies and institutions working with Blockchain, DLT and emerging technologies.">
   <meta name="theme-color" content="#000000">
@@ -27,7 +29,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../static/css/abpe.css?v=2026121719">
+  <link rel="stylesheet" href="../static/css/abpe.css?v=2026121720">
   <script type="application/ld+json" data-lang-skip>
 {
   "@context": "https://schema.org",
@@ -56,32 +58,32 @@
 </head>
 <body>
   <div class="progress" aria-hidden="true"></div>
-  <a class="skip-link" href="#contenido">Skip to content</a>
+  <a class="skip-link" href="#content">Skip to content</a>
 
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="#inicio" aria-label="ABPE, go to home">
+      <a class="brand" href="#home" aria-label="ABPE, go to home">
         <img src="../static/img/logo-abpe-dark.jpg" alt="ABPE · Blockchain Association of Peru" width="479" height="195">
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span></button>
       <nav class="nav" id="menu" aria-label="Main">
         <ul class="nav__links">
-          <li><a href="#nosotros">About us</a></li>
-          <li><a href="#que-hacemos">What we do</a></li>
-          <li><a href="#eventos">Events</a></li>
-          <li><a href="#consejo">Board</a></li>
-          <li><a href="#contacto">Contact</a></li>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#what-we-do">What we do</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#board">Board</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
-        <a class="btn btn--primary btn--sm" href="membresia.html">Join</a>
+        <a class="btn btn--primary btn--sm" href="membership.html">Join</a>
         <a class="lang-switch" href="../index.html" hreflang="es" lang="es" data-lang="es" aria-label="Versión en español">ES</a>
       </nav>
     </div>
   </header>
 
-  <main id="contenido">
+  <main id="content">
 
     <!-- HERO -->
-    <section class="hero" id="inicio">
+    <section class="hero" id="home">
       <div class="hero__fx" aria-hidden="true">
         <span class="hero__blob hero__blob--magenta"></span>
         <span class="hero__blob hero__blob--yellow"></span>
@@ -96,8 +98,8 @@
           <p class="hero__lead">We bring together professionals, companies and institutions.</p>
           <p class="hero__lead hero__lead--2">At ABPE they find strategic partners, an active community and representation before the government, regulators and other institutions.</p>
           <div class="hero__actions">
-            <a class="btn btn--primary" href="#nosotros">Meet the association</a>
-            <a class="btn btn--ghost" href="membresia.html">How to join</a>
+            <a class="btn btn--primary" href="#about">Meet the association</a>
+            <a class="btn btn--ghost" href="membership.html">How to join</a>
           </div>
         </div>
         <div class="hero__stats">
@@ -105,7 +107,7 @@
             <span class="stat__value">+<span data-count="130">130</span></span>
             <h3>Members</h3>
             <p>Professionals, startups, companies and institutions.</p>
-            <p class="stat__link"><a class="link-arrow" href="socios.html">Meet our members</a></p>
+            <p class="stat__link"><a class="link-arrow" href="members.html">Meet our members</a></p>
           </div>
           <div class="card card--dark stat">
             <h3>Representation</h3>
@@ -117,12 +119,12 @@
           </div>
         </div>
       </div>
-      <a class="hero__cue" href="#nosotros" aria-label="Scroll to About us"><span></span></a>
+      <a class="hero__cue" href="#about" aria-label="Scroll to About us"><span></span></a>
     </section>
     <div class="gradient-bar"></div>
 
-    <!-- NOSOTROS -->
-    <section class="section" id="nosotros">
+    <!-- ABOUT -->
+    <section class="section" id="about">
       <div class="container about">
         <div class="about__text reveal">
           <span class="eyebrow">About us</span>
@@ -131,7 +133,7 @@
           <p>We were born around Blockchain and DLT. Today we also embrace emerging technologies such as artificial intelligence where they meet blockchain.</p>
           <p><strong>We work to be the reference for blockchain in Peru.</strong> We connect the private sector, academia and the government. We give technical opinions on the rules that affect the industry. We showcase the projects that already work in the country. And we want to take this work to more regions.</p>
           <p>We believe in citizens who own their data, and in transparency, financial inclusion and the traceability of information.</p>
-          <p><a class="link-arrow" href="estatuto.html">Read our bylaws</a></p>
+          <p><a class="link-arrow" href="bylaws.html">Read our bylaws</a></p>
         </div>
         <div class="manifesto reveal">
           <div class="card">
@@ -166,13 +168,13 @@
       </div>
     </section>
 
-    <!-- QUÉ HACEMOS -->
-    <section class="section section--tint" id="que-hacemos">
+    <!-- WHAT WE DO -->
+    <section class="section section--tint" id="what-we-do">
       <div class="container">
         <div class="section-head reveal">
           <span class="eyebrow">What we do</span>
           <h2>What ABPE does for its members and for the industry</h2>
-          <p>Six lines of work. All of them come from the purposes set out in the association's <a class="link-arrow" href="estatuto.html">bylaws</a>.</p>
+          <p>Six lines of work. All of them come from the purposes set out in the association's <a class="link-arrow" href="bylaws.html">bylaws</a>.</p>
         </div>
         <div class="grid grid--3 reveal">
           <div class="card card--white">
@@ -209,8 +211,8 @@
       </div>
     </section>
 
-    <!-- CON QUIÉN TRABAJAMOS -->
-    <section class="section" id="publicos">
+    <!-- AUDIENCES -->
+    <section class="section" id="audiences">
       <div class="container">
         <div class="section-head reveal">
           <span class="eyebrow">Who we work with</span>
@@ -239,12 +241,12 @@
             <p>Clear information about blockchain in Peru and direct contact with the Board.</p>
           </div>
         </div>
-        <p class="mt-6 reveal"><a class="link-arrow" href="#contacto">Write to us</a></p>
+        <p class="mt-6 reveal"><a class="link-arrow" href="#contact">Write to us</a></p>
       </div>
     </section>
 
-    <!-- EVENTOS Y NOTICIAS -->
-    <section class="section section--dark has-glow" id="eventos">
+    <!-- EVENTS AND NEWS -->
+    <section class="section section--dark has-glow" id="events">
       <div class="container">
         <div class="section-head reveal">
           <span class="eyebrow">Events and news</span>
@@ -261,7 +263,7 @@
               <a class="btn btn--primary btn--sm" href="https://luma.com/ABPE" target="_blank" rel="noopener">See all events</a>
             </div>
           </div>
-          <div class="agenda__col" id="noticias">
+          <div class="agenda__col" id="news">
             <h3 class="agenda__title">News</h3>
             <ul class="feed">
               <li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7520577334668730369/" target="_blank" rel="noopener">
@@ -291,8 +293,8 @@
       </div>
     </section>
 
-    <!-- PARTICIPA -->
-    <section class="section section--tint" id="participa">
+    <!-- GET INVOLVED -->
+    <section class="section section--tint" id="get-involved">
       <div class="container">
         <div class="section-head reveal">
           <span class="eyebrow">Get involved</span>
@@ -308,7 +310,7 @@
               <li>A clear role and support from your director.</li>
               <li>Access to the network of members, allies and events.</li>
             </ul>
-            <a class="btn btn--primary" href="embajadores.html">I want to be an ambassador</a>
+            <a class="btn btn--primary" href="ambassadors.html">I want to be an ambassador</a>
           </div>
           <div class="card card--portal on-dark">
             <span class="tag tag--soon" style="align-self:flex-start">Open community</span>
@@ -320,8 +322,8 @@
       </div>
     </section>
 
-    <!-- CONSEJO -->
-    <section class="section section--black" id="consejo">
+    <!-- BOARD -->
+    <section class="section section--black" id="board">
       <div class="container">
         <div class="section-head reveal">
           <span class="eyebrow">Board of Directors 2026–2028</span>
@@ -358,8 +360,8 @@
     </section>
     <div class="gradient-bar"></div>
 
-    <!-- PREGUNTAS FRECUENTES -->
-    <section class="section section--tint" id="preguntas">
+    <!-- FAQ -->
+    <section class="section section--tint" id="faq">
       <div class="container faq">
         <div class="section-head reveal">
           <span class="eyebrow">Frequently asked questions</span>
@@ -380,11 +382,11 @@
           </details>
           <details class="faq__item">
             <summary>How do I join?</summary>
-            <p>You complete the pre-registration and present the support of two members in good standing. If you don't know any yet, the community is the best place to start. Your application is reviewed and, once approved, you pay the annual fee. The steps are in the <a href="membresia.html">Membership</a> page.</p>
+            <p>You complete the pre-registration and present the support of two members in good standing. If you don't know any yet, the community is the best place to start. Your application is reviewed and, once approved, you pay the annual fee. The steps are in the <a href="membership.html">Membership</a> page.</p>
           </details>
           <details class="faq__item">
             <summary>Can I take part without being a member?</summary>
-            <p>Yes. You can apply to the <a href="#participa">Ambassador Program</a>, go to the <a href="#eventos">open events</a> and join the <a href="https://chat.whatsapp.com/GTb25BeBje6HLRb7aOuZZS" target="_blank" rel="noopener">WhatsApp community</a>.</p>
+            <p>Yes. You can apply to the <a href="#get-involved">Ambassador Program</a>, go to the <a href="#events">open events</a> and join the <a href="https://chat.whatsapp.com/GTb25BeBje6HLRb7aOuZZS" target="_blank" rel="noopener">WhatsApp community</a>.</p>
           </details>
           <details class="faq__item">
             <summary>Does ABPE promote any cryptocurrency or network?</summary>
@@ -392,14 +394,14 @@
           </details>
           <details class="faq__item">
             <summary>How do I contact ABPE?</summary>
-            <p>Through the <a href="#contacto">contact form</a> on this page.</p>
+            <p>Through the <a href="#contact">contact form</a> on this page.</p>
           </details>
         </div>
       </div>
     </section>
 
-    <!-- CONTACTO -->
-    <section class="section section--dark" id="contacto">
+    <!-- CONTACT -->
+    <section class="section section--dark" id="contact">
       <div class="container contact">
         <div class="reveal">
           <span class="eyebrow">Contact</span>
@@ -409,16 +411,16 @@
         <div class="reveal">
           <form class="contact-form" data-msg-captcha="Please complete the verification before sending." data-msg-sending="Sending…" data-msg-ok="Message sent. We will reply soon." data-msg-error="It could not be sent. Please try again in a few minutes." data-endpoint="https://api.web3forms.com/submit" data-key="11f78904-98fa-467a-9092-d2f1d55e9418" novalidate>
             <div class="field">
-              <label for="c-nombre">Full name</label>
-              <input id="c-nombre" name="name" type="text" autocomplete="name" minlength="5" required>
+              <label for="contact-name">Full name</label>
+              <input maxlength="200" id="contact-name" name="name" type="text" autocomplete="name" minlength="5" required>
             </div>
             <div class="field">
-              <label for="c-correo">Email</label>
-              <input id="c-correo" name="email" type="email" autocomplete="email" required>
+              <label for="contact-email">Email</label>
+              <input maxlength="254" id="contact-email" name="email" type="email" autocomplete="email" required>
             </div>
             <div class="field field--full" data-from>
-              <label for="c-tipo">Where are you writing from?</label>
-              <select id="c-tipo" name="escribe_desde" required>
+              <label for="contact-sender-type">Where are you writing from?</label>
+              <select id="contact-sender-type" name="sender_type" required>
                 <option value="">Choose an option</option>
                 <option>On my own behalf</option>
                 <option data-org>A company</option>
@@ -428,12 +430,12 @@
               </select>
             </div>
             <div class="field" data-org-field hidden>
-              <label for="c-org">Organization</label>
-              <input id="c-org" name="organizacion" type="text" autocomplete="organization">
+              <label for="contact-organization">Organization</label>
+              <input maxlength="200" id="contact-organization" name="organization" type="text" autocomplete="organization">
             </div>
             <div class="field field--full">
-              <label for="c-mensaje">Message</label>
-              <textarea id="c-mensaje" name="message" rows="5" required></textarea>
+              <label for="contact-message">Message</label>
+              <textarea maxlength="3000" id="contact-message" name="message" rows="5" required></textarea>
             </div>
             <input type="checkbox" name="botcheck" class="field__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
             <div class="field field--full">
@@ -449,14 +451,14 @@
       </div>
     </section>
 
-    <!-- CTA -->
+    <!-- CLOSING CALL TO ACTION -->
     <section class="section cta">
       <div class="container reveal">
         <h2>Let's build Peru's blockchain ecosystem together</h2>
         <p>If you share this purpose, this is your place.</p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="membresia.html">I want to join</a>
-          <a class="btn btn--outline" href="#contacto">Write to us</a>
+          <a class="btn btn--primary" href="membership.html">I want to join</a>
+          <a class="btn btn--outline" href="#contact">Write to us</a>
         </div>
       </div>
     </section>
@@ -471,24 +473,24 @@
       <div>
         <h4>Association</h4>
         <ul>
-          <li><a href="#nosotros">About us</a></li>
-          <li><a href="#que-hacemos">What we do</a></li>
-          <li><a href="#consejo">Board</a></li>
-          <li><a href="estatuto.html">Bylaws</a></li>
-          <li><a href="prensa.html">Press</a></li>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#what-we-do">What we do</a></li>
+          <li><a href="#board">Board</a></li>
+          <li><a href="bylaws.html">Bylaws</a></li>
+          <li><a href="press.html">Press</a></li>
         </ul>
       </div>
       <div>
         <h4>Get involved</h4>
         <ul>
-          <li><a href="membresia.html">Membership</a></li>
-          <li><a href="#eventos">Events</a></li>
-          <li><a href="#noticias">News</a></li>
-          <li><a href="#participa">Ambassador Program</a></li>
-          <li><a href="#participa">Community</a></li>
-          <li><a href="socios.html">Members</a></li>
-          <li><a href="#preguntas">Frequently asked questions</a></li>
-          <li><a href="#contacto">Contact</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="#events">Events</a></li>
+          <li><a href="#news">News</a></li>
+          <li><a href="#get-involved">Ambassador Program</a></li>
+          <li><a href="#get-involved">Community</a></li>
+          <li><a href="members.html">Members</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+          <li><a href="#contact">Contact</a></li>
         </ul>
       </div>
       <div>
@@ -510,7 +512,7 @@
   </footer>
   <div class="gradient-bar"></div>
 
-  <script src="../static/js/abpe.js?v=2026121719" defer></script>
+  <script src="../static/js/abpe.js?v=2026121720" defer></script>
   <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>

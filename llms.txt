@@ -13,12 +13,12 @@ Datos clave:
 ## Páginas
 
 - [Inicio](https://blockchainperu.org/): quiénes somos, qué hacemos, eventos, noticias, Consejo Directivo y contacto.
-- [Membresía](https://blockchainperu.org/membresia.html): tipos de membresía, beneficios y proceso para asociarse.
-- [Postular](https://blockchainperu.org/postular.html): formulario de pre-registro para personas y empresas.
-- [Programa de Embajadores](https://blockchainperu.org/embajadores.html): convocatoria y formulario para ser embajador de una dirección del Consejo.
-- [Socios](https://blockchainperu.org/socios.html): profesionales y empresas que integran la asociación.
-- [Prensa](https://blockchainperu.org/prensa.html): información institucional, notas en medios y kit de marca.
-- [Estatuto](https://blockchainperu.org/estatuto.html): resumen del estatuto inscrito.
+- [Membresía](https://blockchainperu.org/membership.html): tipos de membresía, beneficios y proceso para asociarse.
+- [Postular](https://blockchainperu.org/apply.html): formulario de pre-registro para personas y empresas.
+- [Programa de Embajadores](https://blockchainperu.org/ambassadors.html): convocatoria y formulario para ser embajador de una dirección del Consejo.
+- [Socios](https://blockchainperu.org/members.html): profesionales y empresas que integran la asociación.
+- [Prensa](https://blockchainperu.org/press.html): información institucional, notas en medios y kit de marca.
+- [Estatuto](https://blockchainperu.org/bylaws.html): resumen del estatuto inscrito.
 
 ## Canales
 

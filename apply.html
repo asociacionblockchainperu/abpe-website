@@ -3,7 +3,9 @@
 <head>
   <meta charset="utf-8">
   <script>(function(){try{var p=localStorage.getItem('abpe-lang');if(p==='es')return;var ua=navigator.userAgent||'';if(navigator.webdriver||/bot|crawl|spider|slurp|google|bing|duckduck|baidu|yandex|facebookexternalhit|linkedin|whatsapp|telegram|preview/i.test(ua))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||'es').toLowerCase();if(p==='en'||l.indexOf('es')!==0){var f=location.pathname.split('/').pop()||'index.html';location.replace('en/'+f+location.search+location.hash);}}catch(e){}})();</script>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0OFC+jU3ncrmThnIl+L1G2femKleDvk8ShTS1CnsNnY=' 'sha256-BdCIn3sKr3gD6JT5WYSBq1N3n0mZdFV0gVH0dZfn0aI=' https://web3forms.com https://hcaptcha.com https://*.hcaptcha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://hcaptcha.com https://*.hcaptcha.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://luma.com https://lu.ma https://hcaptcha.com https://*.hcaptcha.com; connect-src 'self' https://api.web3forms.com https://docs.google.com https://hcaptcha.com https://*.hcaptcha.com; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Postula | ABPE</title>
   <meta name="description" content="Pre-registro para asociarte a la Asociación Blockchain &amp; DLT del Perú como persona natural, startup o empresa.">
   <meta name="theme-color" content="#000000">
@@ -12,13 +14,13 @@
   <meta property="og:locale" content="es_PE">
   <meta property="og:title" content="Postula | ABPE">
   <meta property="og:description" content="La asociación de quienes trabajan con Blockchain y DLT en el Perú.">
-  <meta property="og:url" content="https://blockchainperu.org/postular.html">
+  <meta property="og:url" content="https://blockchainperu.org/apply.html">
   <meta property="og:image" content="https://blockchainperu.org/static/img/logo-abpe-dark-vertical.jpg">
 
-  <link rel="alternate" hreflang="es" href="https://blockchainperu.org/postular.html">
-  <link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/postular.html">
-  <link rel="alternate" hreflang="x-default" href="https://blockchainperu.org/postular.html">
-  <link rel="canonical" href="https://blockchainperu.org/postular.html">
+  <link rel="alternate" hreflang="es" href="https://blockchainperu.org/apply.html">
+  <link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/apply.html">
+  <link rel="alternate" hreflang="x-default" href="https://blockchainperu.org/apply.html">
+  <link rel="canonical" href="https://blockchainperu.org/apply.html">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:site" content="@ABPE_Asociacion">
   <meta property="og:site_name" content="ABPE · Asociación Blockchain &amp; DLT del Perú">
@@ -27,33 +29,33 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="static/css/abpe.css?v=2026121719">
+  <link rel="stylesheet" href="static/css/abpe.css?v=2026121720">
 </head>
 <body>
   <div class="progress" aria-hidden="true"></div>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <a class="skip-link" href="#content">Saltar al contenido</a>
 
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="index.html#inicio" aria-label="ABPE, ir al inicio">
+      <a class="brand" href="index.html#home" aria-label="ABPE, ir al inicio">
         <img src="static/img/logo-abpe-dark.jpg" alt="ABPE · Asociación Blockchain Perú" width="479" height="195">
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
       <nav class="nav" id="menu" aria-label="Principal">
         <ul class="nav__links">
-          <li><a href="index.html#nosotros">Quiénes somos</a></li>
-          <li><a href="index.html#que-hacemos">Qué hacemos</a></li>
-          <li><a href="index.html#eventos">Eventos</a></li>
-          <li><a href="index.html#consejo">Directorio</a></li>
-          <li><a href="index.html#contacto">Contacto</a></li>
+          <li><a href="index.html#about">Quiénes somos</a></li>
+          <li><a href="index.html#what-we-do">Qué hacemos</a></li>
+          <li><a href="index.html#events">Eventos</a></li>
+          <li><a href="index.html#board">Directorio</a></li>
+          <li><a href="index.html#contact">Contacto</a></li>
         </ul>
-        <a class="btn btn--primary btn--sm" href="membresia.html">Asóciate</a>
-        <a class="lang-switch" href="en/postular.html" hreflang="en" lang="en" data-lang="en" aria-label="English version">EN</a>
+        <a class="btn btn--primary btn--sm" href="membership.html">Asóciate</a>
+        <a class="lang-switch" href="en/apply.html" hreflang="en" lang="en" data-lang="en" aria-label="English version">EN</a>
       </nav>
     </div>
   </header>
 
-  <main id="contenido">
+  <main id="content">
     <section class="page-hero has-glow">
       <div class="container">
         <span class="eyebrow">Postulación</span>
@@ -67,59 +69,59 @@
       <div class="container apply">
         <div class="apply__main">
           <div class="tabs" role="tablist" aria-label="Tipo de postulación">
-            <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="persona">Persona natural</button>
-            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="empresa">Startup o empresa</button>
+            <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="individual">Persona natural</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="company">Startup o empresa</button>
           </div>
           <div class="apply__card">
-            <form class="form-light" id="form-persona" data-form-label="Registro de posible socio: persona natural" data-subject="Nuevo registro de posible socio (persona natural) | Web ABPE" data-gform="https://docs.google.com/forms/d/e/1FAIpQLSddesSWCFcT63P7oEMD6AkufiOtPVTXw6-E1JzIayby0lGIKA/formResponse" data-endpoint="https://api.web3forms.com/submit" data-key="11f78904-98fa-467a-9092-d2f1d55e9418" novalidate>
+            <form class="form-light" id="form-individual" data-form-label="Registro de posible socio: persona natural" data-subject="Nuevo registro de posible socio (persona natural) | Web ABPE" data-gform="https://docs.google.com/forms/d/e/1FAIpQLSddesSWCFcT63P7oEMD6AkufiOtPVTXw6-E1JzIayby0lGIKA/formResponse" data-endpoint="https://api.web3forms.com/submit" data-key="11f78904-98fa-467a-9092-d2f1d55e9418" novalidate>
               <div class="field">
-                <label for="p-nombre">Nombres y apellidos</label>
-                <input id="p-nombre" name="entry.2005620554" type="text" autocomplete="name" required>
+                <label for="ind-name">Nombres y apellidos</label>
+                <input maxlength="200" id="ind-name" name="entry.2005620554" type="text" autocomplete="name" required>
               </div>
               <div class="field">
-                <label for="p-correo">Correo electrónico</label>
-                <input id="p-correo" name="entry.1045781291" type="email" autocomplete="email" required>
+                <label for="ind-email">Correo electrónico</label>
+                <input maxlength="254" id="ind-email" name="entry.1045781291" type="email" autocomplete="email" required>
               </div>
               <div class="field">
-                <label for="p-tel">Número de teléfono</label>
-                <input id="p-tel" name="entry.1166974658" type="tel" autocomplete="tel" required>
+                <label for="ind-phone">Número de teléfono</label>
+                <input maxlength="30" id="ind-phone" name="entry.1166974658" type="tel" autocomplete="tel" required>
               </div>
               <div class="field">
-                <label for="p-form">Formación profesional</label>
-                <input id="p-form" name="entry.1875211172" type="text" required>
+                <label for="ind-background">Formación profesional</label>
+                <input maxlength="200" id="ind-background" name="entry.1875211172" type="text" required>
               </div>
               <div class="field field--full">
-                <label for="p-dir">Dirección</label>
-                <input id="p-dir" name="entry.1065046570" type="text" autocomplete="street-address" required>
+                <label for="ind-address">Dirección</label>
+                <input maxlength="200" id="ind-address" name="entry.1065046570" type="text" autocomplete="street-address" required>
               </div>
               <div class="field">
-                <label for="p-dist">Distrito</label>
-                <input id="p-dist" name="entry.1291153202" type="text" required>
+                <label for="ind-district">Distrito</label>
+                <input maxlength="200" id="ind-district" name="entry.1291153202" type="text" required>
               </div>
               <div class="field">
-                <label for="p-ciudad">Ciudad</label>
-                <input id="p-ciudad" name="entry.755842585" type="text" autocomplete="address-level2" required>
+                <label for="ind-city">Ciudad</label>
+                <input maxlength="200" id="ind-city" name="entry.755842585" type="text" autocomplete="address-level2" required>
               </div>
               <div class="field">
-                <label for="p-pais">País</label>
-                <input id="p-pais" name="entry.1474176814" type="text" autocomplete="country-name" required>
+                <label for="ind-country">País</label>
+                <input maxlength="200" id="ind-country" name="entry.1474176814" type="text" autocomplete="country-name" required>
               </div>
               <div class="field">
-                <label for="p-li">LinkedIn <small>(opcional)</small></label>
-                <input id="p-li" name="entry.647640932" type="text">
+                <label for="ind-linkedin">LinkedIn <small>(opcional)</small></label>
+                <input maxlength="200" id="ind-linkedin" name="entry.647640932" type="text">
               </div>
               <h3 class="form-light__title field--full">Tus motivaciones</h3>
               <div class="field field--full">
-                <label for="p-mot">¿Qué te motiva a ser socio de ABPE?</label>
-                <textarea id="p-mot" name="entry.1312610799" rows="4" required></textarea>
+                <label for="ind-motivation">¿Qué te motiva a ser socio de ABPE?</label>
+                <textarea maxlength="3000" id="ind-motivation" name="entry.1312610799" rows="4" required></textarea>
               </div>
               <div class="field field--full">
-                <label for="p-apo">¿Qué puedes aportar a la asociación?</label>
-                <textarea id="p-apo" name="entry.1546074763" rows="4" required></textarea>
+                <label for="ind-contribution">¿Qué puedes aportar a la asociación?</label>
+                <textarea maxlength="3000" id="ind-contribution" name="entry.1546074763" rows="4" required></textarea>
               </div>
               <div class="field field--full">
-                <label for="p-ado">Desde tu perspectiva profesional o tu formación, ¿cómo puedes aportar a la adopción de blockchain en el Perú?</label>
-                <textarea id="p-ado" name="entry.1031024109" rows="4" required></textarea>
+                <label for="ind-adoption">Desde tu perspectiva profesional o tu formación, ¿cómo puedes aportar a la adopción de blockchain en el Perú?</label>
+                <textarea maxlength="3000" id="ind-adoption" name="entry.1031024109" rows="4" required></textarea>
               </div>
               <fieldset class="field field--full checks">
                 <legend>Áreas de interés <small>(opcional)</small></legend>
@@ -141,79 +143,79 @@
                 <p class="form-light__status" role="status" aria-live="polite"></p>
               </div>
             </form>
-            <form class="form-light" id="form-empresa" data-form-label="Registro de posible socio: empresa o startup" data-subject="Nuevo registro de posible socio (empresa o startup) | Web ABPE" data-gform="https://docs.google.com/forms/d/e/1FAIpQLSedWbk3VXIuCQ7sLTf4QCAnq30PFabY5otbfdin63rs_DAjOA/formResponse" data-endpoint="https://api.web3forms.com/submit" data-key="11f78904-98fa-467a-9092-d2f1d55e9418" novalidate hidden>
+            <form class="form-light" id="form-company" data-form-label="Registro de posible socio: empresa o startup" data-subject="Nuevo registro de posible socio (empresa o startup) | Web ABPE" data-gform="https://docs.google.com/forms/d/e/1FAIpQLSedWbk3VXIuCQ7sLTf4QCAnq30PFabY5otbfdin63rs_DAjOA/formResponse" data-endpoint="https://api.web3forms.com/submit" data-key="11f78904-98fa-467a-9092-d2f1d55e9418" novalidate hidden>
               <div class="field">
-                <label for="e-com">Nombre comercial</label>
-                <input id="e-com" name="entry.1007402775" type="text" autocomplete="organization" required>
+                <label for="co-trade-name">Nombre comercial</label>
+                <input maxlength="200" id="co-trade-name" name="entry.1007402775" type="text" autocomplete="organization" required>
               </div>
               <div class="field">
-                <label for="e-rs">Razón social</label>
-                <input id="e-rs" name="entry.146761787" type="text" required>
+                <label for="co-legal-name">Razón social</label>
+                <input maxlength="200" id="co-legal-name" name="entry.146761787" type="text" required>
               </div>
               <div class="field">
-                <label for="e-ruc">Registro de contribuyente (RUC)</label>
-                <input id="e-ruc" name="entry.1843372601" type="text" required>
+                <label for="co-tax-id">Registro de contribuyente (RUC)</label>
+                <input maxlength="200" id="co-tax-id" name="entry.1843372601" type="text" required>
               </div>
               <div class="field">
-                <label for="e-anio">Año de constitución</label>
-                <input id="e-anio" name="entry.537203069" type="text" required>
+                <label for="co-year">Año de constitución</label>
+                <input maxlength="200" id="co-year" name="entry.537203069" type="text" required>
               </div>
               <div class="field">
-                <label for="e-tec">Sector de tecnología</label>
-                <input id="e-tec" name="entry.1875211172" type="text" required>
+                <label for="co-tech-sector">Sector de tecnología</label>
+                <input maxlength="200" id="co-tech-sector" name="entry.1875211172" type="text" required>
               </div>
               <div class="field">
-                <label for="e-ind">Sector de industria</label>
-                <input id="e-ind" name="entry.993580422" type="text" required>
+                <label for="co-industry">Sector de industria</label>
+                <input maxlength="200" id="co-industry" name="entry.993580422" type="text" required>
               </div>
               <div class="field field--full">
-                <label for="e-rep">Nombre completo del representante legal</label>
-                <input id="e-rep" name="entry.2005620554" type="text" autocomplete="name" required>
+                <label for="co-representative">Nombre completo del representante legal</label>
+                <input maxlength="200" id="co-representative" name="entry.2005620554" type="text" autocomplete="name" required>
               </div>
               <div class="field">
-                <label for="e-correo">Correo electrónico</label>
-                <input id="e-correo" name="entry.1045781291" type="email" autocomplete="email" required>
+                <label for="co-email">Correo electrónico</label>
+                <input maxlength="254" id="co-email" name="entry.1045781291" type="email" autocomplete="email" required>
               </div>
               <div class="field">
-                <label for="e-tel">Número de teléfono</label>
-                <input id="e-tel" name="entry.1166974658" type="tel" autocomplete="tel" required>
+                <label for="co-phone">Número de teléfono</label>
+                <input maxlength="30" id="co-phone" name="entry.1166974658" type="tel" autocomplete="tel" required>
               </div>
               <div class="field field--full">
-                <label for="e-dir">Dirección</label>
-                <input id="e-dir" name="entry.1065046570" type="text" autocomplete="street-address" required>
+                <label for="co-address">Dirección</label>
+                <input maxlength="200" id="co-address" name="entry.1065046570" type="text" autocomplete="street-address" required>
               </div>
               <div class="field">
-                <label for="e-dist">Distrito</label>
-                <input id="e-dist" name="entry.1291153202" type="text" required>
+                <label for="co-district">Distrito</label>
+                <input maxlength="200" id="co-district" name="entry.1291153202" type="text" required>
               </div>
               <div class="field">
-                <label for="e-ciudad">Ciudad</label>
-                <input id="e-ciudad" name="entry.755842585" type="text" autocomplete="address-level2" required>
+                <label for="co-city">Ciudad</label>
+                <input maxlength="200" id="co-city" name="entry.755842585" type="text" autocomplete="address-level2" required>
               </div>
               <div class="field">
-                <label for="e-pais">País</label>
-                <input id="e-pais" name="entry.545606384" type="text" autocomplete="country-name" required>
+                <label for="co-country">País</label>
+                <input maxlength="200" id="co-country" name="entry.545606384" type="text" autocomplete="country-name" required>
               </div>
               <div class="field">
-                <label for="e-li">LinkedIn <small>(opcional)</small></label>
-                <input id="e-li" name="entry.647640932" type="text">
+                <label for="co-linkedin">LinkedIn <small>(opcional)</small></label>
+                <input maxlength="200" id="co-linkedin" name="entry.647640932" type="text">
               </div>
               <div class="field field--full">
-                <label for="e-web">Sitio web <small>(opcional)</small></label>
-                <input id="e-web" name="entry.158239463" type="text">
+                <label for="co-website">Sitio web <small>(opcional)</small></label>
+                <input maxlength="200" id="co-website" name="entry.158239463" type="text">
               </div>
               <h3 class="form-light__title field--full">Sus motivaciones</h3>
               <div class="field field--full">
-                <label for="e-mot">¿Qué los motiva a ser socios de ABPE?</label>
-                <textarea id="e-mot" name="entry.1312610799" rows="4" required></textarea>
+                <label for="co-motivation">¿Qué los motiva a ser socios de ABPE?</label>
+                <textarea maxlength="3000" id="co-motivation" name="entry.1312610799" rows="4" required></textarea>
               </div>
               <div class="field field--full">
-                <label for="e-apo">¿Qué pueden aportar a la asociación?</label>
-                <textarea id="e-apo" name="entry.1546074763" rows="4" required></textarea>
+                <label for="co-contribution">¿Qué pueden aportar a la asociación?</label>
+                <textarea maxlength="3000" id="co-contribution" name="entry.1546074763" rows="4" required></textarea>
               </div>
               <div class="field field--full">
-                <label for="e-ado">Desde su perspectiva empresarial, ¿cómo pueden aportar a la adopción de blockchain en el Perú?</label>
-                <textarea id="e-ado" name="entry.1031024109" rows="4" required></textarea>
+                <label for="co-adoption">Desde su perspectiva empresarial, ¿cómo pueden aportar a la adopción de blockchain en el Perú?</label>
+                <textarea maxlength="3000" id="co-adoption" name="entry.1031024109" rows="4" required></textarea>
               </div>
               <fieldset class="field field--full checks">
                 <legend>Grupos de trabajo <small>(opcional)</small></legend>
@@ -239,25 +241,25 @@
             <div class="apply__done" hidden>
               <h2>Recibimos tu postulación</h2>
               <p>Gracias por querer ser parte de ABPE. Te escribiremos al correo que registraste con los siguientes pasos.</p>
-              <p class="mt-5"><a class="btn btn--outline" href="index.html#participa">Mientras tanto, únete a la comunidad</a></p>
+              <p class="mt-5"><a class="btn btn--outline" href="index.html#get-involved">Mientras tanto, únete a la comunidad</a></p>
             </div>
           </div>
         </div>
         <aside class="apply__side">
           <div class="card card--white">
             <h3>Cuota anual</h3>
-            <p data-for="persona">S/ 300 al año, o su equivalente en dólares al tipo de cambio del día. Se paga una vez aprobada tu postulación.</p>
-            <p data-for="empresa" hidden>US$ 150 al año para startups con menos de un año de constitución. US$ 1,500 al año para empresas y US$ 2,500 desde US$ 1 millón de facturación. O su equivalente en soles al tipo de cambio del día.</p>
+            <p data-for="individual">S/ 300 al año, o su equivalente en dólares al tipo de cambio del día. Se paga una vez aprobada tu postulación.</p>
+            <p data-for="company" hidden>US$ 150 al año para startups con menos de un año de constitución. US$ 1,500 al año para empresas y US$ 2,500 desde US$ 1 millón de facturación. O su equivalente en soles al tipo de cambio del día.</p>
           </div>
           <div class="card card--white">
             <h3>Cómo es el proceso</h3>
             <ol class="steps">
               <li><span class="num">1</span><div><strong>Pre-registro</strong><span class="steps__txt">Completas este formulario.</span></div></li>
-              <li><span class="num num--3">2</span><div><strong>Cartas de apoyo</strong><span class="steps__txt">El <a href="estatuto.html#asociados">estatuto</a> pide el respaldo de dos asociados hábiles. Si aún no los conoces, únete a la <a href="index.html#participa">comunidad</a>.</span></div></li>
+              <li><span class="num num--3">2</span><div><strong>Cartas de apoyo</strong><span class="steps__txt">El <a href="bylaws.html#members">estatuto</a> pide el respaldo de dos asociados hábiles. Si aún no los conoces, únete a la <a href="index.html#get-involved">comunidad</a>.</span></div></li>
               <li><span class="num num--5">3</span><div><strong>Evaluación y bienvenida</strong><span class="steps__txt">Una vez aprobada tu solicitud, pagas la cuota anual.</span></div></li>
             </ol>
           </div>
-          <p class="apply__other">¿Universidad o institución? <a href="index.html#contacto">Escríbenos</a>.</p>
+          <p class="apply__other">¿Universidad o institución? <a href="index.html#contact">Escríbenos</a>.</p>
         </aside>
       </div>
     </section>
@@ -272,24 +274,24 @@
       <div>
         <h4>Asociación</h4>
         <ul>
-          <li><a href="index.html#nosotros">Nosotros</a></li>
-          <li><a href="index.html#que-hacemos">Qué hacemos</a></li>
-          <li><a href="index.html#consejo">Directorio</a></li>
-          <li><a href="estatuto.html">Estatuto</a></li>
-          <li><a href="prensa.html">Prensa</a></li>
+          <li><a href="index.html#about">Nosotros</a></li>
+          <li><a href="index.html#what-we-do">Qué hacemos</a></li>
+          <li><a href="index.html#board">Directorio</a></li>
+          <li><a href="bylaws.html">Estatuto</a></li>
+          <li><a href="press.html">Prensa</a></li>
         </ul>
       </div>
       <div>
         <h4>Participa</h4>
         <ul>
-          <li><a href="membresia.html">Membresía</a></li>
-          <li><a href="index.html#eventos">Eventos</a></li>
-          <li><a href="index.html#noticias">Noticias</a></li>
-          <li><a href="index.html#participa">Programa de Embajadores</a></li>
-          <li><a href="index.html#participa">Comunidad</a></li>
-          <li><a href="socios.html">Socios</a></li>
-          <li><a href="index.html#preguntas">Preguntas frecuentes</a></li>
-          <li><a href="index.html#contacto">Contacto</a></li>
+          <li><a href="membership.html">Membresía</a></li>
+          <li><a href="index.html#events">Eventos</a></li>
+          <li><a href="index.html#news">Noticias</a></li>
+          <li><a href="index.html#get-involved">Programa de Embajadores</a></li>
+          <li><a href="index.html#get-involved">Comunidad</a></li>
+          <li><a href="members.html">Socios</a></li>
+          <li><a href="index.html#faq">Preguntas frecuentes</a></li>
+          <li><a href="index.html#contact">Contacto</a></li>
         </ul>
       </div>
       <div>
@@ -311,7 +313,7 @@
   </footer>
   <div class="gradient-bar"></div>
 
-  <script src="static/js/abpe.js?v=2026121719" defer></script>
+  <script src="static/js/abpe.js?v=2026121720" defer></script>
   <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>

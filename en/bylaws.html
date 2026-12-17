@@ -3,14 +3,16 @@
 <head>
   <meta charset="utf-8">
   
-    <meta name="viewport" content="width=device-width, initial-scale=1">
+      <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-0OFC+jU3ncrmThnIl+L1G2femKleDvk8ShTS1CnsNnY=' 'sha256-BdCIn3sKr3gD6JT5WYSBq1N3n0mZdFV0gVH0dZfn0aI=' https://web3forms.com https://hcaptcha.com https://*.hcaptcha.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com https://hcaptcha.com https://*.hcaptcha.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; frame-src https://luma.com https://lu.ma https://hcaptcha.com https://*.hcaptcha.com; connect-src 'self' https://api.web3forms.com https://docs.google.com https://hcaptcha.com https://*.hcaptcha.com; form-action 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Bylaws | ABPE · Blockchain Association of Peru</title>
   <meta name="description" content="Purposes, governing bodies and main rules of the bylaws of the Blockchain &amp; DLT Association of Peru, registered in the Public Registry.">
   <meta name="theme-color" content="#000000">
-  <link rel="alternate" hreflang="es" href="https://blockchainperu.org/estatuto.html">
-  <link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/estatuto.html">
-  <link rel="alternate" hreflang="x-default" href="https://blockchainperu.org/estatuto.html">
-  <link rel="canonical" href="https://blockchainperu.org/en/estatuto.html">
+  <link rel="alternate" hreflang="es" href="https://blockchainperu.org/bylaws.html">
+  <link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/bylaws.html">
+  <link rel="alternate" hreflang="x-default" href="https://blockchainperu.org/bylaws.html">
+  <link rel="canonical" href="https://blockchainperu.org/en/bylaws.html">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:site" content="@ABPE_Asociacion">
   <meta property="og:site_name" content="ABPE · Blockchain &amp; DLT Association of Peru">
@@ -19,7 +21,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../static/css/abpe.css?v=2026121719">
+  <link rel="stylesheet" href="../static/css/abpe.css?v=2026121720">
   <style>
     .doc { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 64px; align-items: start; }
     .doc__toc { position: sticky; top: calc(var(--header-h) + 24px); }
@@ -41,28 +43,28 @@
     .doc__note { background: var(--abpe-cream); color: var(--abpe-orange-text); border-radius: 12px; padding: 16px 20px; font-size: 0.96rem; }
     @media (max-width: 900px) { .doc { grid-template-columns: minmax(0, 1fr); gap: 32px; } .doc__toc { position: static; } }
   </style>
-  <meta property="og:url" content="https://blockchainperu.org/en/estatuto.html">
+  <meta property="og:url" content="https://blockchainperu.org/en/bylaws.html">
 </head>
 <body>
   <div class="progress" aria-hidden="true"></div>
-  <a class="skip-link" href="#contenido">Skip to content</a>
+  <a class="skip-link" href="#content">Skip to content</a>
 
   <header class="site-header">
     <div class="container">
-      <a class="brand" href="index.html#inicio" aria-label="ABPE, go to home">
+      <a class="brand" href="index.html#home" aria-label="ABPE, go to home">
         <img src="../static/img/logo-abpe-dark.jpg" alt="ABPE · Blockchain Association of Peru" width="479" height="195">
       </a>
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span></button>
       <nav class="nav" id="menu" aria-label="Main">
         <ul class="nav__links">
-          <li><a href="index.html#nosotros">About us</a></li>
-          <li><a href="index.html#que-hacemos">What we do</a></li>
-          <li><a href="index.html#eventos">Events</a></li>
-          <li><a href="index.html#consejo">Board</a></li>
-          <li><a href="index.html#contacto">Contact</a></li>
+          <li><a href="index.html#about">About us</a></li>
+          <li><a href="index.html#what-we-do">What we do</a></li>
+          <li><a href="index.html#events">Events</a></li>
+          <li><a href="index.html#board">Board</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
         </ul>
-        <a class="btn btn--primary btn--sm" href="membresia.html">Join</a>
-        <a class="lang-switch" href="../estatuto.html" hreflang="es" lang="es" data-lang="es" aria-label="Versión en español">ES</a>
+        <a class="btn btn--primary btn--sm" href="membership.html">Join</a>
+        <a class="lang-switch" href="../bylaws.html" hreflang="es" lang="es" data-lang="es" aria-label="Versión en español">ES</a>
       </nav>
     </div>
   </header>
@@ -78,24 +80,24 @@
   </section>
   <div class="gradient-bar"></div>
 
-  <main class="section" id="contenido">
+  <main class="section" id="content">
     <div class="container doc">
       <aside class="doc__toc" aria-label="Contents">
         <h4>Contents</h4>
         <ul>
-          <li><a href="#registro">Registration</a></li>
-          <li><a href="#fines">Purposes</a></li>
-          <li><a href="#patrimonio">Assets</a></li>
-          <li><a href="#asociados">Members</a></li>
-          <li><a href="#gobierno">Governing bodies</a></li>
-          <li><a href="#asamblea">General Assembly</a></li>
-          <li><a href="#consejo">Board of Directors</a></li>
-          <li><a href="#etica">Ethics and Discipline Committee</a></li>
+          <li><a href="#registration">Registration</a></li>
+          <li><a href="#purposes">Purposes</a></li>
+          <li><a href="#assets">Assets</a></li>
+          <li><a href="#members">Members</a></li>
+          <li><a href="#governance">Governing bodies</a></li>
+          <li><a href="#assembly">General Assembly</a></li>
+          <li><a href="#board">Board of Directors</a></li>
+          <li><a href="#ethics">Ethics and Discipline Committee</a></li>
         </ul>
       </aside>
 
       <div class="doc__body">
-        <section id="registro">
+        <section id="registration">
           <h2>Registration</h2>
           <span class="doc__art">Registry entry No. 14837668</span>
           <p>The Blockchain &amp; DLT Association of Peru was incorporated by public deed on October 2, 2021 and is registered in the Legal Entities Registry of Lima (Registry Zone No. IX of Sunarp).</p>
@@ -103,10 +105,10 @@
           <p class="doc__note">This page presents a plain-language extract of the bylaws, translated from Spanish. In case of any difference, the Spanish text registered in the registry entry prevails.</p>
         </section>
 
-        <section id="fines">
+        <section id="purposes">
           <h2>Purposes of the association</h2>
           <span class="doc__art">Article 2</span>
-          <ol class="fines">
+          <ol class="purposes">
             <li>Promote innovation and the adoption of blockchain technology in the private sector and among government entities, as a way to drive transparency and fight corruption.</li>
             <li>Drive and contribute to the adoption of blockchain technology in Peru and Latin America.</li>
             <li>Promote the blockchain technology innovation ecosystem through technical and educational assistance for startups, developers, private companies and public entities.</li>
@@ -125,14 +127,14 @@
           </ol>
         </section>
 
-        <section id="patrimonio">
+        <section id="assets">
           <h2>Assets</h2>
           <span class="doc__art">Article 6</span>
           <p>The association's assets are used exclusively to achieve its purposes and objectives. They cannot be distributed, directly or indirectly, among members or parties related to them.</p>
           <p>The association cannot commit its assets to cover its members' obligations.</p>
         </section>
 
-        <section id="asociados">
+        <section id="members">
           <h2>Members</h2>
           <span class="doc__art">Article 9</span>
           <ul class="rules">
@@ -141,10 +143,10 @@
             <li>The Board of Directors adds the application to the agenda of the next General Assembly or submits it to the membership committee, for acceptance or rejection.</li>
             <li>Ordinary members have voice and vote in the General Assembly and can take part in ordinary and extraordinary sessions.</li>
           </ul>
-          <p class="mt-5"><a class="link-arrow" href="membresia.html">See how to join</a></p>
+          <p class="mt-5"><a class="link-arrow" href="membership.html">See how to join</a></p>
         </section>
 
-        <section id="gobierno">
+        <section id="governance">
           <h2>Governing bodies</h2>
           <span class="doc__art">Article 21</span>
           <ul class="rules">
@@ -155,7 +157,7 @@
           </ul>
         </section>
 
-        <section id="asamblea">
+        <section id="assembly">
           <h2>General Assembly of Members</h2>
           <span class="doc__art">Articles 22, 23 and 26 to 29</span>
           <ul class="rules">
@@ -169,7 +171,7 @@
           </ul>
         </section>
 
-        <section id="consejo">
+        <section id="board">
           <h2>Board of Directors</h2>
           <span class="doc__art">Articles 30, 31, 33, 34, 36 and 37</span>
           <ul class="rules">
@@ -179,10 +181,10 @@
             <li>The president of the Board of Directors is also the president of the association: calls and chairs the sessions and the General Assembly and represents the association.</li>
             <li>The vice president replaces the president in case of absence or impediment.</li>
           </ul>
-          <p class="mt-5"><a class="link-arrow" href="index.html#consejo">Meet the 2026–2028 Board of Directors</a></p>
+          <p class="mt-5"><a class="link-arrow" href="index.html#board">Meet the 2026–2028 Board of Directors</a></p>
         </section>
 
-        <section id="etica">
+        <section id="ethics">
           <h2>Ethics and Discipline Committee</h2>
           <span class="doc__art">Article 43</span>
           <ul class="rules">
@@ -205,24 +207,24 @@
       <div>
         <h4>Association</h4>
         <ul>
-          <li><a href="index.html#nosotros">About us</a></li>
-          <li><a href="index.html#que-hacemos">What we do</a></li>
-          <li><a href="index.html#consejo">Board</a></li>
-          <li><a href="estatuto.html">Bylaws</a></li>
-          <li><a href="prensa.html">Press</a></li>
+          <li><a href="index.html#about">About us</a></li>
+          <li><a href="index.html#what-we-do">What we do</a></li>
+          <li><a href="index.html#board">Board</a></li>
+          <li><a href="bylaws.html">Bylaws</a></li>
+          <li><a href="press.html">Press</a></li>
         </ul>
       </div>
       <div>
         <h4>Get involved</h4>
         <ul>
-          <li><a href="membresia.html">Membership</a></li>
-          <li><a href="index.html#eventos">Events</a></li>
-          <li><a href="index.html#noticias">News</a></li>
-          <li><a href="index.html#participa">Ambassador Program</a></li>
-          <li><a href="index.html#participa">Community</a></li>
-          <li><a href="socios.html">Members</a></li>
-          <li><a href="index.html#preguntas">Frequently asked questions</a></li>
-          <li><a href="index.html#contacto">Contact</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="index.html#events">Events</a></li>
+          <li><a href="index.html#news">News</a></li>
+          <li><a href="index.html#get-involved">Ambassador Program</a></li>
+          <li><a href="index.html#get-involved">Community</a></li>
+          <li><a href="members.html">Members</a></li>
+          <li><a href="index.html#faq">Frequently asked questions</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
         </ul>
       </div>
       <div>
@@ -244,6 +246,6 @@
   </footer>
   <div class="gradient-bar"></div>
 
-  <script src="../static/js/abpe.js?v=2026121719" defer></script>
+  <script src="../static/js/abpe.js?v=2026121720" defer></script>
 </body>
 </html>
