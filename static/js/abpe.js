@@ -166,7 +166,7 @@
         tab.classList.toggle('is-active', active);
         tab.setAttribute('aria-selected', String(active));
       });
-      document.querySelectorAll('form[data-apply]').forEach(function (f) { f.hidden = f.id !== 'form-' + name; });
+      document.querySelectorAll('form[data-gform]').forEach(function (f) { f.hidden = f.id !== 'form-' + name; });
       document.querySelectorAll('[data-for]').forEach(function (el) { el.hidden = el.getAttribute('data-for') !== name; });
       if (done) done.hidden = true;
     };
@@ -175,7 +175,9 @@
     });
     var wanted = (window.location.search.match(/[?&]tipo=(persona|empresa)/) || [])[1];
     showTab(wanted || 'persona');
-    document.querySelectorAll('form[data-apply]').forEach(function (f) {
+    // Applications go to the association's Google Forms, so answers land in the same response sheets.
+    // Google does not allow reading the response from another site, so delivery cannot be confirmed here.
+    document.querySelectorAll('form[data-gform]').forEach(function (f) {
       var note = f.querySelector('.form-light__status');
       f.addEventListener('submit', function (event) {
         event.preventDefault();
@@ -183,25 +185,15 @@
         if (!captchaDone(f)) { note.textContent = 'Completa la verificación antes de enviar.'; return; }
         var raw = new FormData(f);
         if (raw.get('botcheck')) return;
-        raw.delete('botcheck');
-        var data = new FormData();
-        var seen = {};
+        var data = new URLSearchParams();
         raw.forEach(function (value, key) {
-          if (seen[key]) return;
-          seen[key] = true;
-          data.append(key, raw.getAll(key).join('; '));
+          if (key.indexOf('entry.') === 0) data.append(key, value);
         });
-        var kind = f.getAttribute('data-apply') === 'empresa' ? 'startup o empresa' : 'persona natural';
-        data.append('access_key', f.getAttribute('data-key'));
-        data.append('subject', 'Postulación a ABPE: ' + kind);
-        data.append('from_name', 'Web ABPE');
         var button = f.querySelector('button[type="submit"]');
         button.disabled = true;
         note.textContent = 'Enviando…';
-        fetch(f.getAttribute('data-endpoint'), { method: 'POST', headers: { Accept: 'application/json' }, body: data })
-          .then(function (response) { return response.json(); })
-          .then(function (result) {
-            if (!result || !result.success) throw new Error('send failed');
+        fetch(f.getAttribute('data-gform'), { method: 'POST', mode: 'no-cors', body: data })
+          .then(function () {
             f.reset();
             captchaReset();
             f.hidden = true;
@@ -209,7 +201,7 @@
             if (done) { done.hidden = false; done.scrollIntoView({ block: 'center' }); }
           })
           .catch(function () {
-            note.textContent = 'No se pudo enviar. Inténtalo de nuevo en unos minutos.';
+            note.textContent = 'No se pudo enviar. Revisa tu conexión e inténtalo de nuevo.';
           })
           .then(function () { button.disabled = false; });
       });
