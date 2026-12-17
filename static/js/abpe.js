@@ -49,6 +49,8 @@
     }
   };
 
+  var siteLanguage = document.documentElement.lang.indexOf('en') === 0 ? 'Inglés' : 'Español';
+
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // Reading progress bar and header state
@@ -200,7 +202,10 @@
         var raw = new FormData(f);
         if (raw.get('botcheck')) return;
         var toGoogle = new URLSearchParams();
+        var isCompany = f.id === 'form-empresa';
         var copy = new FormData();
+        copy.append('Formulario', isCompany ? 'Registro de posible socio: empresa o startup' : 'Registro de posible socio: persona natural');
+        copy.append('Idioma de la web', siteLanguage);
         var seen = {};
         Array.prototype.forEach.call(f.elements, function (el) {
           if (!el.name || el.name.indexOf('entry.') !== 0) return;
@@ -210,10 +215,11 @@
           seen[key] = seen[key] ? seen[key] + '; ' + el.value : el.value;
         });
         Object.keys(seen).forEach(function (key) { copy.append(key, seen[key]); });
-        var kind = f.id === 'form-empresa' ? 'startup o empresa' : 'persona natural';
         copy.append('access_key', f.getAttribute('data-key'));
-        copy.append('subject', 'Postulación a ABPE: ' + kind);
-        copy.append('from_name', 'Web ABPE');
+        copy.append('subject', isCompany
+          ? 'Nuevo registro de posible socio (empresa o startup) | Web ABPE'
+          : 'Nuevo registro de posible socio (persona natural) | Web ABPE');
+        copy.append('from_name', 'Web ABPE · Postulaciones');
         var token = raw.get('h-captcha-response');
         if (token) copy.append('h-captcha-response', token);
         var button = f.querySelector('button[type="submit"]');
@@ -269,11 +275,16 @@
         status.textContent = form.getAttribute('data-msg-error') || 'El formulario todavía no está conectado a un buzón.';
         return;
       }
-      var data = new FormData(form);
-      if (data.get('botcheck')) return;
-      data.delete('botcheck');
+      var raw = new FormData(form);
+      if (raw.get('botcheck')) return;
+      raw.delete('botcheck');
+      var data = new FormData();
+      data.append('Formulario', 'Contacto');
+      data.append('Idioma de la web', siteLanguage);
+      raw.forEach(function (value, key) { data.append(key, value); });
       data.append('access_key', form.dataset.key);
-      data.append('subject', 'Contacto desde la web de ABPE');
+      data.append('subject', 'Nuevo mensaje desde el formulario de contacto | Web ABPE');
+      data.append('from_name', 'Web ABPE · Contacto');
       var button = form.querySelector('button[type="submit"]');
       button.disabled = true;
       status.textContent = form.getAttribute('data-msg-sending') || 'Enviando…';
