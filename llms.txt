@@ -1,32 +1,56 @@
 # Asociación Blockchain & DLT del Perú (ABPE)
 
-> ABPE es una asociación civil sin fines de lucro, inscrita en Registros Públicos de Lima (partida N.º 14837668), que reúne a profesionales, startups, empresas e instituciones que trabajan con Blockchain, DLT y tecnologías emergentes en el Perú. Conecta al sector privado, la academia y el Estado, da opinión técnica sobre las normas que afectan a la industria y difunde los proyectos que funcionan en el país.
+> ABPE es una asociación civil sin fines de lucro, inscrita en el Registro de Personas Jurídicas de Lima (partida N.º 14837668), que reúne a profesionales, startups, empresas e instituciones que trabajan con Blockchain, DLT y tecnologías emergentes en el Perú. Conecta al sector privado, la academia y el Estado, da opinión técnica sobre las normas que afectan a la industria y difunde los proyectos que funcionan en el país.
 
-Datos clave:
+ABPE (Blockchain & DLT Association of Peru) is a non-profit civil association based in Lima that brings together professionals, companies and institutions working with Blockchain, DLT and emerging technologies in Peru. The full site is also available in English at https://blockchainperu.org/en/.
 
-- Nombre oficial: Asociación Blockchain & DLT del Perú. Sigla: ABPE.
-- Sede: Lima, Perú. Constituida el 2 de octubre de 2021.
-- Consejo Directivo 2026–2028: Manuel Pachas (Presidente), Dayana Salinas (Vicepresidenta), Alexander Coral (Tesorero y Director de Expansión y Alianzas Institucionales), Bryan Rojas (Secretario General y Director Legal y de Asuntos Regulatorios), Javier Quinte Sánchez (Vocal y Director de Tecnología e Innovación), Jaddy Fernández (Vocal y Directora de Inclusión de la Mujer).
-- Es neutral en tecnología: no promueve una red, un token ni un proveedor en particular.
-- Membresía anual: S/ 300 personas; US$ 150 startups con menos de un año; US$ 1,500 empresas y US$ 2,500 desde US$ 1 millón de facturación. Universidades e instituciones: a conversar.
+## Datos clave
+
+- Nombre oficial: Asociación Blockchain & DLT del Perú. Sigla: ABPE. También conocida como Asociación Blockchain Perú.
+- Sede: Lima, Perú. Constituida por escritura pública el 2 de octubre de 2021.
+- Más de 130 asociados entre profesionales, startups, empresas e instituciones.
+- Consejo Directivo 2026–2028 (en funciones desde el 22 de octubre de 2026): Manuel Pachas (Presidente), Dayana Salinas (Vicepresidenta), Alexander Coral (Tesorero y Director de Expansión y Alianzas Institucionales), Bryan Rojas (Secretario General y Director Legal y de Asuntos Regulatorios), Javier Quinte Sánchez (Vocal y Director de Tecnología e Innovación), Jaddy Fernández (Vocal y Directora de Inclusión de la Mujer).
+- Es neutral en tecnología: no promueve una red, un token ni un proveedor en particular. Es apartidaria.
+
+## Qué hace
+
+- Voz ante el Estado: lleva la posición de la industria a entidades públicas y reguladores en una mesa de diálogo permanente.
+- Educación con líderes de la industria en Blockchain y DLT.
+- Encuentros de negocios y networking entre empresas y profesionales del ecosistema.
+- Convenios y pilotos con universidades, entidades del Estado y empresas.
+- Reporte anual «Estado del Blockchain en el Perú».
+- Transparencia: los socios pueden verificar las finanzas de la asociación en la cadena.
+
+## Membresía
+
+- Persona natural: S/ 300 al año.
+- Startup (menos de un año de constitución): US$ 150 al año.
+- Empresa: US$ 1,500 al año; US$ 2,500 desde US$ 1 millón de facturación.
+- Universidades e instituciones: se conversa la forma de sumarse.
+- En todos los casos se puede pagar el equivalente al tipo de cambio del día.
+- Proceso: pre-registro en la web, respaldo de dos asociados hábiles (estatuto, artículo 9), evaluación por la Asamblea General o el comité de afiliación y pago de la cuota anual.
+
+## Cómo participar sin ser socio
+
+- Programa de Embajadores: cada dirección del Consejo trabaja con un embajador voluntario.
+- Eventos abiertos publicados en https://luma.com/ABPE.
+- Comunidad abierta en WhatsApp, enlazada desde la portada.
 
 ## Páginas
 
-- [Inicio](https://blockchainperu.org/): quiénes somos, qué hacemos, eventos, noticias, Consejo Directivo y contacto.
-- [Membresía](https://blockchainperu.org/membership.html): tipos de membresía, beneficios y proceso para asociarse.
-- [Postular](https://blockchainperu.org/apply.html): formulario de pre-registro para personas y empresas.
-- [Programa de Embajadores](https://blockchainperu.org/ambassadors.html): convocatoria y formulario para ser embajador de una dirección del Consejo.
+- [Inicio](https://blockchainperu.org/): quiénes somos, qué hacemos, eventos, noticias, Consejo Directivo, preguntas frecuentes y contacto.
+- [Membresía](https://blockchainperu.org/membership.html): tipos de membresía, cuotas, beneficios y proceso.
+- [Postular](https://blockchainperu.org/apply.html): pre-registro para personas y empresas.
+- [Programa de Embajadores](https://blockchainperu.org/ambassadors.html): convocatoria y formulario.
 - [Socios](https://blockchainperu.org/members.html): profesionales y empresas que integran la asociación.
 - [Prensa](https://blockchainperu.org/press.html): información institucional, notas en medios y kit de marca.
 - [Estatuto](https://blockchainperu.org/bylaws.html): resumen del estatuto inscrito.
 
-## Canales
+## Contacto y canales
 
+- Formulario de contacto: https://blockchainperu.org/#contact
 - [LinkedIn](https://www.linkedin.com/company/asociacion-blockchain-per%C3%BA-abpe/)
 - [Eventos en Luma](https://luma.com/ABPE)
 - [X](https://twitter.com/ABPE_Asociacion)
 - [Instagram](https://www.instagram.com/abpe_peru/)
-
-## English
-
-- [Home (English)](https://blockchainperu.org/en/): the same content in English. ABPE (Blockchain & DLT Association of Peru) is a non-profit civil association based in Lima that brings together professionals, companies and institutions working with Blockchain, DLT and emerging technologies in Peru.
+- [YouTube](https://www.youtube.com/channel/UCmjAk3HtG-RO9b1b58GNmdQ)
