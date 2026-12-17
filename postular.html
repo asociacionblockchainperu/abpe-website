@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Postula | ABPE</title>
+  <meta name="description" content="Pre-registro para asociarte a la Asociación Blockchain &amp; DLT del Perú como persona natural, startup o empresa.">
+  <meta name="theme-color" content="#000000">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Postula | ABPE">
+  <meta property="og:description" content="La asociación de quienes trabajan con Blockchain y DLT en el Perú.">
+  <meta property="og:url" content="https://blockchainperu.org/postular.html">
+  <meta property="og:image" content="https://blockchainperu.org/static/img/logo-abpe-dark-vertical.jpg">
+
+  <link rel="icon" href="static/img/favicon.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="static/css/abpe.css?v=2026121707">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html#inicio" aria-label="ABPE, ir al inicio">
+        <img src="static/img/logo-abpe-dark.jpg" alt="ABPE · Asociación Blockchain Perú" width="479" height="195">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+      <nav class="nav" id="menu" aria-label="Principal">
+        <ul class="nav__links">
+          <li><a href="index.html#nosotros">Quiénes somos</a></li>
+          <li><a href="index.html#que-hacemos">Qué hacemos</a></li>
+          <li><a href="index.html#eventos">Eventos</a></li>
+          <li><a href="index.html#consejo">Directorio</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm" href="membresia.html">Asóciate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="page-hero has-glow">
+      <div class="container">
+        <span class="eyebrow">Postulación</span>
+        <h1>Postula a ABPE</h1>
+        <p>Completa el pre-registro. Después te contactamos para los siguientes pasos.</p>
+      </div>
+    </section>
+    <div class="gradient-bar"></div>
+
+    <section class="section section--tint">
+      <div class="container apply">
+        <div class="apply__main">
+          <div class="tabs" role="tablist" aria-label="Tipo de postulación">
+            <button class="tab is-active" type="button" role="tab" aria-selected="true" data-tab="persona">Persona natural</button>
+            <button class="tab" type="button" role="tab" aria-selected="false" data-tab="empresa">Startup o empresa</button>
+          </div>
+          <div class="apply__card">
+            <form class="form-light" id="form-persona" data-apply="persona" data-endpoint="https://api.web3forms.com/submit" data-key="11f78904-98fa-467a-9092-d2f1d55e9418" novalidate>
+              <div class="field">
+                <label for="p-nombre">Nombres y apellidos</label>
+                <input id="p-nombre" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="p-correo">Correo electrónico</label>
+                <input id="p-correo" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="p-tel">Número de teléfono</label>
+                <input id="p-tel" name="Teléfono" type="tel" autocomplete="tel" required>
+              </div>
+              <div class="field">
+                <label for="p-form">Formación profesional</label>
+                <input id="p-form" name="Formación profesional" type="text" required>
+              </div>
+              <div class="field field--full">
+                <label for="p-dir">Dirección</label>
+                <input id="p-dir" name="Dirección" type="text" autocomplete="street-address" required>
+              </div>
+              <div class="field">
+                <label for="p-dist">Distrito</label>
+                <input id="p-dist" name="Distrito" type="text" required>
+              </div>
+              <div class="field">
+                <label for="p-ciudad">Ciudad</label>
+                <input id="p-ciudad" name="Ciudad" type="text" autocomplete="address-level2" required>
+              </div>
+              <div class="field">
+                <label for="p-pais">País</label>
+                <input id="p-pais" name="País" type="text" autocomplete="country-name" required>
+              </div>
+              <div class="field">
+                <label for="p-li">LinkedIn <small>(opcional)</small></label>
+                <input id="p-li" name="LinkedIn" type="text">
+              </div>
+              <h3 class="form-light__title field--full">Tus motivaciones</h3>
+              <div class="field field--full">
+                <label for="p-mot">¿Qué te motiva a ser socio de ABPE?</label>
+                <textarea id="p-mot" name="Motivación" rows="4" required></textarea>
+              </div>
+              <div class="field field--full">
+                <label for="p-apo">¿Qué puedes aportar a la asociación?</label>
+                <textarea id="p-apo" name="Aporte a la asociación" rows="4" required></textarea>
+              </div>
+              <div class="field field--full">
+                <label for="p-ado">Desde tu perspectiva profesional o tu formación, ¿cómo puedes aportar a la adopción de blockchain en el Perú?</label>
+                <textarea id="p-ado" name="Aporte a la adopción" rows="4" required></textarea>
+              </div>
+              <fieldset class="field field--full checks">
+                <legend>Áreas de interés <small>(opcional)</small></legend>
+                <label class="check"><input type="checkbox" name="Áreas de interés" value="Capacitaciones"> <span>Capacitaciones</span></label>
+                <label class="check"><input type="checkbox" name="Áreas de interés" value="Alianzas y convenios"> <span>Alianzas y convenios</span></label>
+                <label class="check"><input type="checkbox" name="Áreas de interés" value="Cripto finanzas"> <span>Cripto finanzas</span></label>
+                <label class="check"><input type="checkbox" name="Áreas de interés" value="Laboratorio de desarrollo de productos y servicios"> <span>Laboratorio de desarrollo de productos y servicios</span></label>
+                <label class="check"><input type="checkbox" name="Áreas de interés" value="Marketing, comunicaciones y afiliaciones"> <span>Marketing, comunicaciones y afiliaciones</span></label>
+                <label class="check"><input type="checkbox" name="Áreas de interés" value="Incubadora y aceleradora"> <span>Incubadora y aceleradora</span></label>
+                <label class="check"><input type="checkbox" name="Áreas de interés" value="Políticas públicas"> <span>Políticas públicas</span></label>
+              </fieldset>
+              <input type="checkbox" name="botcheck" class="field__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <div class="field field--full">
+                <div class="h-captcha" data-captcha="true" data-lang="es"></div>
+              </div>
+              <div class="field field--full">
+                <button class="btn btn--primary" type="submit">Enviar postulación</button>
+                <p class="form-light__note">Usamos tus datos solo para evaluar tu postulación.</p>
+                <p class="form-light__status" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+            <form class="form-light" id="form-empresa" data-apply="empresa" data-endpoint="https://api.web3forms.com/submit" data-key="11f78904-98fa-467a-9092-d2f1d55e9418" novalidate hidden>
+              <div class="field">
+                <label for="e-com">Nombre comercial</label>
+                <input id="e-com" name="Nombre comercial" type="text" autocomplete="organization" required>
+              </div>
+              <div class="field">
+                <label for="e-rs">Razón social</label>
+                <input id="e-rs" name="Razón social" type="text" required>
+              </div>
+              <div class="field">
+                <label for="e-ruc">Registro de contribuyente (RUC)</label>
+                <input id="e-ruc" name="RUC" type="text" required>
+              </div>
+              <div class="field">
+                <label for="e-anio">Año de constitución</label>
+                <input id="e-anio" name="Año de constitución" type="text" required>
+              </div>
+              <div class="field">
+                <label for="e-tec">Sector de tecnología</label>
+                <input id="e-tec" name="Sector de tecnología" type="text" required>
+              </div>
+              <div class="field">
+                <label for="e-ind">Sector de industria</label>
+                <input id="e-ind" name="Sector de industria" type="text" required>
+              </div>
+              <div class="field field--full">
+                <label for="e-rep">Nombre completo del representante legal</label>
+                <input id="e-rep" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="e-correo">Correo electrónico</label>
+                <input id="e-correo" name="email" type="email" autocomplete="email" required>
+              </div>
+              <div class="field">
+                <label for="e-tel">Número de teléfono</label>
+                <input id="e-tel" name="Teléfono" type="tel" autocomplete="tel" required>
+              </div>
+              <div class="field field--full">
+                <label for="e-dir">Dirección</label>
+                <input id="e-dir" name="Dirección" type="text" autocomplete="street-address" required>
+              </div>
+              <div class="field">
+                <label for="e-dist">Distrito</label>
+                <input id="e-dist" name="Distrito" type="text" required>
+              </div>
+              <div class="field">
+                <label for="e-ciudad">Ciudad</label>
+                <input id="e-ciudad" name="Ciudad" type="text" autocomplete="address-level2" required>
+              </div>
+              <div class="field">
+                <label for="e-pais">País</label>
+                <input id="e-pais" name="País" type="text" autocomplete="country-name" required>
+              </div>
+              <div class="field">
+                <label for="e-li">LinkedIn <small>(opcional)</small></label>
+                <input id="e-li" name="LinkedIn" type="text">
+              </div>
+              <div class="field field--full">
+                <label for="e-web">Sitio web <small>(opcional)</small></label>
+                <input id="e-web" name="Sitio web" type="text">
+              </div>
+              <h3 class="form-light__title field--full">Sus motivaciones</h3>
+              <div class="field field--full">
+                <label for="e-mot">¿Qué los motiva a ser socios de ABPE?</label>
+                <textarea id="e-mot" name="Motivación" rows="4" required></textarea>
+              </div>
+              <div class="field field--full">
+                <label for="e-apo">¿Qué pueden aportar a la asociación?</label>
+                <textarea id="e-apo" name="Aporte a la asociación" rows="4" required></textarea>
+              </div>
+              <div class="field field--full">
+                <label for="e-ado">Desde su perspectiva empresarial, ¿cómo pueden aportar a la adopción de blockchain en el Perú?</label>
+                <textarea id="e-ado" name="Aporte a la adopción" rows="4" required></textarea>
+              </div>
+              <fieldset class="field field--full checks">
+                <legend>Grupos de trabajo <small>(opcional)</small></legend>
+                <label class="check"><input type="checkbox" name="Grupos de trabajo" value="Capacitaciones"> <span>Capacitaciones</span></label>
+                <label class="check"><input type="checkbox" name="Grupos de trabajo" value="Alianzas y convenios"> <span>Alianzas y convenios</span></label>
+                <label class="check"><input type="checkbox" name="Grupos de trabajo" value="Cripto finanzas"> <span>Cripto finanzas</span></label>
+                <label class="check"><input type="checkbox" name="Grupos de trabajo" value="Laboratorio de desarrollo de productos y servicios"> <span>Laboratorio de desarrollo de productos y servicios</span></label>
+                <label class="check"><input type="checkbox" name="Grupos de trabajo" value="Marketing, comunicaciones y afiliaciones"> <span>Marketing, comunicaciones y afiliaciones</span></label>
+                <label class="check"><input type="checkbox" name="Grupos de trabajo" value="Incubadora y aceleradora"> <span>Incubadora y aceleradora</span></label>
+                <label class="check"><input type="checkbox" name="Grupos de trabajo" value="Políticas públicas"> <span>Políticas públicas</span></label>
+                <label class="check"><input type="checkbox" name="Grupos de trabajo" value="Think Thank, innovación, ideación, exploración de iniciativas."> <span>Think Thank, innovación, ideación, exploración de iniciativas.</span></label>
+              </fieldset>
+              <input type="checkbox" name="botcheck" class="field__trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+              <div class="field field--full">
+                <div class="h-captcha" data-captcha="true" data-lang="es"></div>
+              </div>
+              <div class="field field--full">
+                <button class="btn btn--primary" type="submit">Enviar postulación</button>
+                <p class="form-light__note">Usamos tus datos solo para evaluar tu postulación.</p>
+                <p class="form-light__status" role="status" aria-live="polite"></p>
+              </div>
+            </form>
+            <div class="apply__done" hidden>
+              <h2>Recibimos tu postulación</h2>
+              <p>Gracias por querer ser parte de ABPE. Te escribiremos al correo que registraste con los siguientes pasos.</p>
+              <p class="mt-5"><a class="btn btn--outline" href="index.html#participa">Mientras tanto, únete a la comunidad</a></p>
+            </div>
+          </div>
+        </div>
+        <aside class="apply__side">
+          <div class="card card--white">
+            <h3>Cuota anual</h3>
+            <p data-for="persona">S/ 300 al año, o su equivalente en dólares al tipo de cambio del día. Se paga una vez aprobada tu postulación.</p>
+            <p data-for="empresa" hidden>US$ 150 al año para startups con menos de un año de constitución. US$ 1,500 al año para empresas y US$ 2,500 desde US$ 1 millón de facturación. O su equivalente en soles al tipo de cambio del día.</p>
+          </div>
+          <div class="card card--white">
+            <h3>Cómo es el proceso</h3>
+            <ol class="steps">
+              <li><span class="num">1</span><div><strong>Pre-registro</strong><span class="steps__txt">Completas este formulario.</span></div></li>
+              <li><span class="num num--3">2</span><div><strong>Cartas de apoyo</strong><span class="steps__txt">El <a href="estatuto.html#asociados">estatuto</a> pide el respaldo de dos asociados hábiles. Si aún no los conoces, únete a la <a href="index.html#participa">comunidad</a>.</span></div></li>
+              <li><span class="num num--5">3</span><div><strong>Evaluación y bienvenida</strong><span class="steps__txt">Una vez aprobada tu solicitud, pagas la cuota anual.</span></div></li>
+            </ol>
+          </div>
+          <p class="apply__other">¿Universidad o institución? <a href="index.html#contacto">Escríbenos</a>.</p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div>
+        <img src="static/img/logo-abpe-dark.jpg" alt="ABPE · Asociación Blockchain Perú" width="479" height="195" loading="lazy">
+        <p>Asociación civil sin fines de lucro que reúne a quienes trabajan con Blockchain y DLT en el Perú.</p>
+      </div>
+      <div>
+        <h4>Asociación</h4>
+        <ul>
+          <li><a href="index.html#nosotros">Nosotros</a></li>
+          <li><a href="index.html#que-hacemos">Qué hacemos</a></li>
+          <li><a href="index.html#consejo">Directorio</a></li>
+          <li><a href="estatuto.html">Estatuto</a></li>
+          <li><a href="prensa.html">Prensa</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Participa</h4>
+        <ul>
+          <li><a href="membresia.html">Membresía</a></li>
+          <li><a href="index.html#eventos">Eventos</a></li>
+          <li><a href="index.html#noticias">Noticias</a></li>
+          <li><a href="index.html#participa">Programa de Embajadores</a></li>
+          <li><a href="index.html#participa">Comunidad</a></li>
+          <li><a href="socios.html">Socios</a></li>
+          <li><a href="index.html#preguntas">Preguntas frecuentes</a></li>
+          <li><a href="index.html#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Comunidad</h4>
+        <ul>
+          <li><a href="https://www.linkedin.com/company/asociacion-blockchain-per%C3%BA-abpe/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://twitter.com/ABPE_Asociacion" target="_blank" rel="noopener">X (Twitter)</a></li>
+          <li><a href="https://www.instagram.com/abpe_peru/" target="_blank" rel="noopener">Instagram</a></li>
+          <li><a href="https://chat.whatsapp.com/GTb25BeBje6HLRb7aOuZZS" target="_blank" rel="noopener">WhatsApp</a></li>
+          <li><a href="https://t.me/+b6wVmwGzG0hhMzA5" target="_blank" rel="noopener">Telegram</a></li>
+          <li><a href="https://www.youtube.com/channel/UCmjAk3HtG-RO9b1b58GNmdQ" target="_blank" rel="noopener">YouTube</a></li>
+        </ul>
+      </div>
+      <div class="site-footer__legal">
+        <span>© <span data-year>2026</span> Asociación Blockchain &amp; DLT del Perú (ABPE). Partida registral N.º 14837668, Registro de Personas Jurídicas de Lima.</span>
+        <span>Lima, Perú</span>
+      </div>
+    </div>
+  </footer>
+  <div class="gradient-bar"></div>
+
+  <script src="static/js/abpe.js?v=2026121707" defer></script>
+  <script src="https://web3forms.com/client/script.js" async defer></script>
+</body>
+</html>
