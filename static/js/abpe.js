@@ -11,7 +11,8 @@
     var setOpen = function (open) {
       nav.classList.toggle('is-open', open);
       toggle.setAttribute('aria-expanded', String(open));
-      toggle.setAttribute('aria-label', open ? 'Cerrar menú' : 'Abrir menú');
+      var en = document.documentElement.lang.indexOf('en') === 0;
+      toggle.setAttribute('aria-label', open ? (en ? 'Close menu' : 'Cerrar menú') : (en ? 'Open menu' : 'Abrir menú'));
     };
     toggle.addEventListener('click', function () {
       setOpen(!nav.classList.contains('is-open'));
@@ -23,6 +24,13 @@
       if (event.key === 'Escape') setOpen(false);
     });
   }
+
+  // Remember the language the visitor chooses
+  document.querySelectorAll('[data-lang]').forEach(function (link) {
+    link.addEventListener('click', function () {
+      try { window.localStorage.setItem('abpe-lang', link.getAttribute('data-lang')); } catch (error) { /* storage blocked */ }
+    });
+  });
 
   // Current year in the footer
   document.querySelectorAll('[data-year]').forEach(function (el) {
@@ -176,24 +184,48 @@
     var wanted = (window.location.search.match(/[?&]tipo=(persona|empresa)/) || [])[1];
     showTab(wanted || 'persona');
     // Applications go to the association's Google Forms, so answers land in the same response sheets.
-    // Google does not allow reading the response from another site, so delivery cannot be confirmed here.
+    // Google does not let another site read the result, so a copy is also sent by email through
+    // Web3Forms. That copy is the one we can confirm: success is shown only when it is accepted.
+    var labelFor = function (el) {
+      var field = el.closest('.field');
+      var label = field && (field.querySelector('label[for="' + el.id + '"]') || field.querySelector('legend'));
+      return label ? label.childNodes[0].textContent.trim() : el.name;
+    };
     document.querySelectorAll('form[data-gform]').forEach(function (f) {
       var note = f.querySelector('.form-light__status');
       f.addEventListener('submit', function (event) {
         event.preventDefault();
         if (!f.reportValidity()) return;
-        if (!captchaDone(f)) { note.textContent = 'Completa la verificación antes de enviar.'; return; }
+        if (!captchaDone(f)) { note.textContent = f.getAttribute('data-msg-captcha') || 'Completa la verificación antes de enviar.'; return; }
         var raw = new FormData(f);
         if (raw.get('botcheck')) return;
-        var data = new URLSearchParams();
-        raw.forEach(function (value, key) {
-          if (key.indexOf('entry.') === 0) data.append(key, value);
+        var toGoogle = new URLSearchParams();
+        var copy = new FormData();
+        var seen = {};
+        Array.prototype.forEach.call(f.elements, function (el) {
+          if (!el.name || el.name.indexOf('entry.') !== 0) return;
+          if ((el.type === 'checkbox' || el.type === 'radio') && !el.checked) return;
+          toGoogle.append(el.name, el.value);
+          var key = labelFor(el);
+          seen[key] = seen[key] ? seen[key] + '; ' + el.value : el.value;
         });
+        Object.keys(seen).forEach(function (key) { copy.append(key, seen[key]); });
+        var kind = f.id === 'form-empresa' ? 'startup o empresa' : 'persona natural';
+        copy.append('access_key', f.getAttribute('data-key'));
+        copy.append('subject', 'Postulación a ABPE: ' + kind);
+        copy.append('from_name', 'Web ABPE');
+        var token = raw.get('h-captcha-response');
+        if (token) copy.append('h-captcha-response', token);
         var button = f.querySelector('button[type="submit"]');
         button.disabled = true;
-        note.textContent = 'Enviando…';
-        fetch(f.getAttribute('data-gform'), { method: 'POST', mode: 'no-cors', body: data })
-          .then(function () {
+        note.textContent = f.getAttribute('data-msg-sending') || 'Enviando…';
+        var google = fetch(f.getAttribute('data-gform'), { method: 'POST', mode: 'no-cors', body: toGoogle }).catch(function () {});
+        var backup = fetch(f.getAttribute('data-endpoint'), { method: 'POST', headers: { Accept: 'application/json' }, body: copy })
+          .then(function (response) { return response.json(); });
+        Promise.all([google, backup])
+          .then(function (results) {
+            var result = results[1];
+            if (!result || !result.success) throw new Error('send failed');
             f.reset();
             captchaReset();
             f.hidden = true;
@@ -201,7 +233,8 @@
             if (done) { done.hidden = false; done.scrollIntoView({ block: 'center' }); }
           })
           .catch(function () {
-            note.textContent = 'No se pudo enviar. Revisa tu conexión e inténtalo de nuevo.';
+            captchaReset();
+            note.textContent = f.getAttribute('data-msg-error') || 'No se pudo enviar. Inténtalo de nuevo en unos minutos.';
           })
           .then(function () { button.disabled = false; });
       });
@@ -231,9 +264,9 @@
     form.addEventListener('submit', function (event) {
       event.preventDefault();
       if (!form.reportValidity()) return;
-      if (!captchaDone(form)) { status.textContent = 'Completa la verificación antes de enviar.'; return; }
+      if (!captchaDone(form)) { status.textContent = form.getAttribute('data-msg-captcha') || 'Completa la verificación antes de enviar.'; return; }
       if (!form.dataset.key) {
-        status.textContent = 'El formulario todavía no está conectado a un buzón.';
+        status.textContent = form.getAttribute('data-msg-error') || 'El formulario todavía no está conectado a un buzón.';
         return;
       }
       var data = new FormData(form);
@@ -243,7 +276,7 @@
       data.append('subject', 'Contacto desde la web de ABPE');
       var button = form.querySelector('button[type="submit"]');
       button.disabled = true;
-      status.textContent = 'Enviando…';
+      status.textContent = form.getAttribute('data-msg-sending') || 'Enviando…';
       fetch(form.dataset.endpoint, { method: 'POST', headers: { Accept: 'application/json' }, body: data })
         .then(function (response) {
           if (!response.ok) throw new Error('send failed');
@@ -254,10 +287,10 @@
           form.reset();
           captchaReset();
           if (from) from.dispatchEvent(new Event('change'));
-          status.textContent = 'Mensaje enviado. Te responderemos pronto.';
+          status.textContent = form.getAttribute('data-msg-ok') || 'Mensaje enviado. Te responderemos pronto.';
         })
         .catch(function () {
-          status.textContent = 'No se pudo enviar. Inténtalo de nuevo en unos minutos.';
+          status.textContent = form.getAttribute('data-msg-error') || 'No se pudo enviar. Inténtalo de nuevo en unos minutos.';
         })
         .then(function () { button.disabled = false; });
     });

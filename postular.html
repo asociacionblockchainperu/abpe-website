@@ -2,6 +2,7 @@
 <html lang="es-PE">
 <head>
   <meta charset="utf-8">
+  <script>(function(){try{var p=localStorage.getItem('abpe-lang');if(p==='es')return;var ua=navigator.userAgent||'';if(navigator.webdriver||/bot|crawl|spider|slurp|google|bing|duckduck|baidu|yandex|facebookexternalhit|linkedin|whatsapp|telegram|preview/i.test(ua))return;var l=((navigator.languages&&navigator.languages[0])||navigator.language||'es').toLowerCase();if(p==='en'||l.indexOf('es')!==0){var f=location.pathname.split('/').pop()||'index.html';location.replace('en/'+f+location.search+location.hash);}}catch(e){}})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Postula | ABPE</title>
   <meta name="description" content="Pre-registro para asociarte a la Asociación Blockchain &amp; DLT del Perú como persona natural, startup o empresa.">
@@ -14,6 +15,9 @@
   <meta property="og:url" content="https://blockchainperu.org/postular.html">
   <meta property="og:image" content="https://blockchainperu.org/static/img/logo-abpe-dark-vertical.jpg">
 
+  <link rel="alternate" hreflang="es" href="https://blockchainperu.org/postular.html">
+  <link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/postular.html">
+  <link rel="alternate" hreflang="x-default" href="https://blockchainperu.org/postular.html">
   <link rel="canonical" href="https://blockchainperu.org/postular.html">
   <meta name="twitter:card" content="summary">
   <meta name="twitter:site" content="@ABPE_Asociacion">
@@ -23,7 +27,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="static/css/abpe.css?v=2026121715">
+  <link rel="stylesheet" href="static/css/abpe.css?v=2026121717">
 </head>
 <body>
   <div class="progress" aria-hidden="true"></div>
@@ -44,6 +48,7 @@
           <li><a href="index.html#contacto">Contacto</a></li>
         </ul>
         <a class="btn btn--primary btn--sm" href="membresia.html">Asóciate</a>
+        <a class="lang-switch" href="en/postular.html" hreflang="en" lang="en" data-lang="en" aria-label="English version">EN</a>
       </nav>
     </div>
   </header>
@@ -66,7 +71,7 @@
             <button class="tab" type="button" role="tab" aria-selected="false" data-tab="empresa">Startup o empresa</button>
           </div>
           <div class="apply__card">
-            <form class="form-light" id="form-persona" data-gform="https://docs.google.com/forms/d/e/1FAIpQLSddesSWCFcT63P7oEMD6AkufiOtPVTXw6-E1JzIayby0lGIKA/formResponse" novalidate>
+            <form class="form-light" id="form-persona" data-gform="https://docs.google.com/forms/d/e/1FAIpQLSddesSWCFcT63P7oEMD6AkufiOtPVTXw6-E1JzIayby0lGIKA/formResponse" data-endpoint="https://api.web3forms.com/submit" data-key="11f78904-98fa-467a-9092-d2f1d55e9418" novalidate>
               <div class="field">
                 <label for="p-nombre">Nombres y apellidos</label>
                 <input id="p-nombre" name="entry.2005620554" type="text" autocomplete="name" required>
@@ -136,7 +141,7 @@
                 <p class="form-light__status" role="status" aria-live="polite"></p>
               </div>
             </form>
-            <form class="form-light" id="form-empresa" data-gform="https://docs.google.com/forms/d/e/1FAIpQLSedWbk3VXIuCQ7sLTf4QCAnq30PFabY5otbfdin63rs_DAjOA/formResponse" novalidate hidden>
+            <form class="form-light" id="form-empresa" data-gform="https://docs.google.com/forms/d/e/1FAIpQLSedWbk3VXIuCQ7sLTf4QCAnq30PFabY5otbfdin63rs_DAjOA/formResponse" data-endpoint="https://api.web3forms.com/submit" data-key="11f78904-98fa-467a-9092-d2f1d55e9418" novalidate hidden>
               <div class="field">
                 <label for="e-com">Nombre comercial</label>
                 <input id="e-com" name="entry.1007402775" type="text" autocomplete="organization" required>
@@ -306,7 +311,7 @@
   </footer>
   <div class="gradient-bar"></div>
 
-  <script src="static/js/abpe.js?v=2026121715" defer></script>
+  <script src="static/js/abpe.js?v=2026121717" defer></script>
   <script src="https://web3forms.com/client/script.js" async defer></script>
 </body>
 </html>

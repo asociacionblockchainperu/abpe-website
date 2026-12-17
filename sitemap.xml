@@ -1,9 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://blockchainperu.org/</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://blockchainperu.org/membresia.html</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://blockchainperu.org/postular.html</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://blockchainperu.org/socios.html</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://blockchainperu.org/prensa.html</loc><lastmod>2026-12-17</lastmod></url>
-  <url><loc>https://blockchainperu.org/estatuto.html</loc><lastmod>2026-12-17</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://blockchainperu.org/</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://blockchainperu.org/"/><xhtml:link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/"/></url>
+  <url><loc>https://blockchainperu.org/en/</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://blockchainperu.org/"/><xhtml:link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/"/></url>
+  <url><loc>https://blockchainperu.org/membresia.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://blockchainperu.org/membresia.html"/><xhtml:link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/membresia.html"/></url>
+  <url><loc>https://blockchainperu.org/en/membresia.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://blockchainperu.org/membresia.html"/><xhtml:link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/membresia.html"/></url>
+  <url><loc>https://blockchainperu.org/postular.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://blockchainperu.org/postular.html"/><xhtml:link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/postular.html"/></url>
+  <url><loc>https://blockchainperu.org/en/postular.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://blockchainperu.org/postular.html"/><xhtml:link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/postular.html"/></url>
+  <url><loc>https://blockchainperu.org/socios.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://blockchainperu.org/socios.html"/><xhtml:link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/socios.html"/></url>
+  <url><loc>https://blockchainperu.org/en/socios.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://blockchainperu.org/socios.html"/><xhtml:link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/socios.html"/></url>
+  <url><loc>https://blockchainperu.org/prensa.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://blockchainperu.org/prensa.html"/><xhtml:link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/prensa.html"/></url>
+  <url><loc>https://blockchainperu.org/en/prensa.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://blockchainperu.org/prensa.html"/><xhtml:link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/prensa.html"/></url>
+  <url><loc>https://blockchainperu.org/estatuto.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://blockchainperu.org/estatuto.html"/><xhtml:link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/estatuto.html"/></url>
+  <url><loc>https://blockchainperu.org/en/estatuto.html</loc><lastmod>2026-12-17</lastmod><xhtml:link rel="alternate" hreflang="es" href="https://blockchainperu.org/estatuto.html"/><xhtml:link rel="alternate" hreflang="en" href="https://blockchainperu.org/en/estatuto.html"/></url>
 </urlset>
