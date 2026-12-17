@@ -166,10 +166,10 @@
     } else { running = true; draw(); }
   }
 
-  // Membership application: tabs and submission to the association's response sheet
+  // Application pages: tabs between application types
+  var done = document.querySelector('.apply__done');
   var tabs = document.querySelectorAll('.tab[data-tab]');
   if (tabs.length) {
-    var done = document.querySelector('.apply__done');
     var showTab = function (name) {
       tabs.forEach(function (tab) {
         var active = tab.getAttribute('data-tab') === name;
@@ -185,67 +185,88 @@
     });
     var wanted = (window.location.search.match(/[?&]tipo=(persona|empresa)/) || [])[1];
     showTab(wanted || 'persona');
-    // Applications go to the association's Google Forms, so answers land in the same response sheets.
-    // Google does not let another site read the result, so a copy is also sent by email through
-    // Web3Forms. That copy is the one we can confirm: success is shown only when it is accepted.
-    var labelFor = function (el) {
-      var field = el.closest('.field');
-      var label = field && (field.querySelector('label[for="' + el.id + '"]') || field.querySelector('legend'));
-      return label ? label.childNodes[0].textContent.trim() : el.name;
-    };
-    document.querySelectorAll('form[data-gform]').forEach(function (f) {
-      var note = f.querySelector('.form-light__status');
-      f.addEventListener('submit', function (event) {
-        event.preventDefault();
-        if (!f.reportValidity()) return;
-        if (!captchaDone(f)) { note.textContent = f.getAttribute('data-msg-captcha') || 'Completa la verificación antes de enviar.'; return; }
-        var raw = new FormData(f);
-        if (raw.get('botcheck')) return;
-        var toGoogle = new URLSearchParams();
-        var isCompany = f.id === 'form-empresa';
-        var copy = new FormData();
-        copy.append('Formulario', isCompany ? 'Registro de posible socio: empresa o startup' : 'Registro de posible socio: persona natural');
-        copy.append('Idioma de la web', siteLanguage);
-        var seen = {};
-        Array.prototype.forEach.call(f.elements, function (el) {
-          if (!el.name || el.name.indexOf('entry.') !== 0) return;
-          if ((el.type === 'checkbox' || el.type === 'radio') && !el.checked) return;
-          toGoogle.append(el.name, el.value);
-          var key = labelFor(el);
-          seen[key] = seen[key] ? seen[key] + '; ' + el.value : el.value;
-        });
-        Object.keys(seen).forEach(function (key) { copy.append(key, seen[key]); });
-        copy.append('access_key', f.getAttribute('data-key'));
-        copy.append('subject', isCompany
-          ? 'Nuevo registro de posible socio (empresa o startup) | Web ABPE'
-          : 'Nuevo registro de posible socio (persona natural) | Web ABPE');
-        copy.append('from_name', 'Web ABPE · Postulaciones');
-        var token = raw.get('h-captcha-response');
-        if (token) copy.append('h-captcha-response', token);
-        var button = f.querySelector('button[type="submit"]');
-        button.disabled = true;
-        note.textContent = f.getAttribute('data-msg-sending') || 'Enviando…';
-        var google = fetch(f.getAttribute('data-gform'), { method: 'POST', mode: 'no-cors', body: toGoogle }).catch(function () {});
-        var backup = fetch(f.getAttribute('data-endpoint'), { method: 'POST', headers: { Accept: 'application/json' }, body: copy })
-          .then(function (response) { return response.json(); });
-        Promise.all([google, backup])
-          .then(function (results) {
-            var result = results[1];
-            if (!result || !result.success) throw new Error('send failed');
-            f.reset();
-            captchaReset();
-            f.hidden = true;
-            note.textContent = '';
-            if (done) { done.hidden = false; done.scrollIntoView({ block: 'center' }); }
-          })
-          .catch(function () {
-            captchaReset();
-            note.textContent = f.getAttribute('data-msg-error') || 'No se pudo enviar. Inténtalo de nuevo en unos minutos.';
-          })
-          .then(function () { button.disabled = false; });
-      });
-    });
   }
+
+  // Checkbox groups: at least one required, and an optional maximum
+  document.querySelectorAll('fieldset[data-max]').forEach(function (group) {
+    var max = parseInt(group.getAttribute('data-max'), 10);
+    group.addEventListener('change', function () {
+      var boxes = group.querySelectorAll('input[type="checkbox"]');
+      var checked = group.querySelectorAll('input[type="checkbox"]:checked').length;
+      boxes.forEach(function (box) { box.disabled = !box.checked && checked >= max; });
+    });
+  });
+  var groupsValid = function (f) {
+    var ok = true;
+    f.querySelectorAll('fieldset[data-required-group]').forEach(function (group) {
+      var first = group.querySelector('input[type="checkbox"]');
+      var any = group.querySelector('input[type="checkbox"]:checked');
+      if (first) first.setCustomValidity(any ? '' : (document.documentElement.lang.indexOf('en') === 0 ? 'Choose at least one option.' : 'Elige al menos una opción.'));
+      if (!any) ok = false;
+    });
+    return ok;
+  };
+
+  // Applications go to the association's Google Forms, so answers land in the same response sheets.
+  // Google does not let another site read the result, so a copy is also sent by email through
+  // Web3Forms. That copy is the one we can confirm: success is shown only when it is accepted.
+  var labelFor = function (el) {
+    var field = el.closest('.field');
+    var label = field && (field.querySelector('label[for="' + el.id + '"]') || field.querySelector('legend'));
+    return label ? label.childNodes[0].textContent.trim() : el.name;
+  };
+  document.querySelectorAll('form[data-gform]').forEach(function (f) {
+    var note = f.querySelector('.form-light__status');
+    f.addEventListener('change', function () { groupsValid(f); });
+    f.addEventListener('submit', function (event) {
+      event.preventDefault();
+      groupsValid(f);
+      if (!f.reportValidity()) return;
+      if (!captchaDone(f)) { note.textContent = f.getAttribute('data-msg-captcha') || 'Completa la verificación antes de enviar.'; return; }
+      var raw = new FormData(f);
+      if (raw.get('botcheck')) return;
+      var toGoogle = new URLSearchParams();
+      var copy = new FormData();
+      copy.append('Formulario', f.getAttribute('data-form-label') || 'Postulación');
+      copy.append('Idioma de la web', siteLanguage);
+      var seen = {};
+      Array.prototype.forEach.call(f.elements, function (el) {
+        if (el.name === 'pageHistory') { toGoogle.append(el.name, el.value); return; }
+        if (!el.name || el.name.indexOf('entry.') !== 0) return;
+        if ((el.type === 'checkbox' || el.type === 'radio') && !el.checked) return;
+        toGoogle.append(el.name, el.value);
+        var key = labelFor(el);
+        seen[key] = seen[key] ? seen[key] + '; ' + el.value : el.value;
+      });
+      Object.keys(seen).forEach(function (key) { copy.append(key, seen[key]); });
+      copy.append('access_key', f.getAttribute('data-key'));
+      copy.append('subject', f.getAttribute('data-subject') || 'Nueva postulación | Web ABPE');
+      copy.append('from_name', 'Web ABPE · Postulaciones');
+      var token = raw.get('h-captcha-response');
+      if (token) copy.append('h-captcha-response', token);
+      var button = f.querySelector('button[type="submit"]');
+      button.disabled = true;
+      note.textContent = f.getAttribute('data-msg-sending') || 'Enviando…';
+      var google = fetch(f.getAttribute('data-gform'), { method: 'POST', mode: 'no-cors', body: toGoogle }).catch(function () {});
+      var backup = fetch(f.getAttribute('data-endpoint'), { method: 'POST', headers: { Accept: 'application/json' }, body: copy })
+        .then(function (response) { return response.json(); });
+      Promise.all([google, backup])
+        .then(function (results) {
+          var result = results[1];
+          if (!result || !result.success) throw new Error('send failed');
+          f.reset();
+          captchaReset();
+          f.hidden = true;
+          note.textContent = '';
+          if (done) { done.hidden = false; done.scrollIntoView({ block: 'center' }); }
+        })
+        .catch(function () {
+          captchaReset();
+          note.textContent = f.getAttribute('data-msg-error') || 'No se pudo enviar. Inténtalo de nuevo en unos minutos.';
+        })
+        .then(function () { button.disabled = false; });
+    });
+  });
 
   // Contact form
   var form = document.querySelector('.contact-form');
